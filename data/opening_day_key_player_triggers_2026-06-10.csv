@@ -1,0 +1,12 @@
+match,team,player,role,current_status,if_absent_or_benched,probability_adjustment
+"墨西哥 vs 南非","墨西哥","Raul Jimenez","中锋/终结点","预计首发","墨西哥禁区支点和经验下降","MEX -1到-2pp"
+"墨西哥 vs 南非","墨西哥","Edson Alvarez","后腰/防守转换核心","核心球员","中场保护下降，南非反击上升","MEX -2到-4pp"
+"墨西哥 vs 南非","南非","Ronwen Williams","门将","预计首发","低比分能力下降","MEX 2-0/3-0概率上调"
+"墨西哥 vs 南非","南非","Lyle Foster","中锋/反击支点","预计首发","南非进球期望下降","RSA -1到-2pp"
+"墨西哥 vs 南非","南非","Aubrey Modiba","左后卫","恢复训练/预计参与","左路防守和出球风险增加","MEX右路进攻成功率上调"
+"韩国 vs 捷克","韩国","Son Heung-min","队长/前场核心","预计首发","韩国终结和转换核心缺失","KOR -4到-6pp"
+"韩国 vs 捷克","韩国","Kim Min-jae","中卫核心","预计首发","防Schick和定位球能力下降","CZE +4到+6pp"
+"韩国 vs 捷克","韩国","Lee Kang-in","创造核心","预计首发","韩国破低位能力下降","Draw +1到+2pp"
+"韩国 vs 捷克","捷克","Patrik Schick","中锋/高点/终结","预计首发","捷克主要进球源缺失","CZE -3到-5pp"
+"韩国 vs 捷克","捷克","Tomas Soucek","中场高点/二点","核心球员","定位球和二点威胁下降","CZE -1到-2pp"
+"韩国 vs 捷克","捷克","Ladislav Krejci","队长/中卫","核心球员","防线组织和出球下降","KOR +2到+3pp"

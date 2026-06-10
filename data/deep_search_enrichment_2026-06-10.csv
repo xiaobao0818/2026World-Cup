@@ -1,0 +1,11 @@
+match,source,source_url,new_information,impact,probability_action
+"墨西哥 vs 南非","Opta Analyst match preview","https://theanalyst.com/articles/mexico-vs-south-africa-prediction-world-cup-2026-match-preview","Opta模拟墨西哥胜率66.3%；墨西哥近7次世界杯首战不败；南非世界杯历史9场无0-0","支持墨西哥胜率略高，降低0-0尾部","MEX 64->65; Draw 24->23"
+"墨西哥 vs 南非","Opta Analyst Mexico preview","https://theanalyst.com/articles/mexico-world-cup-2026-preview","墨西哥2026年8场不败，Aguirre任期球队更稳定，Jimenez在Aguirre任期进球效率突出","加强墨西哥防守稳定和中锋支点判断","support 1-0/2-0"
+"墨西哥 vs 南非","Opta Analyst South Africa preview","https://theanalyst.com/articles/south-africa-return-world-cup-transformed-aiming-make-history","南非资格赛只让对手5.2 xG和场均2.0射正，但自身只有12.9 xG","支持南非难打穿但进攻上限有限","keep under lean"
+"墨西哥 vs 南非","RotoWire preview","https://www.rotowire.com/soccer/article/mexico-vs-south-africa-preview-predicted-lineups-team-news-world-cup-preview-117405","墨西哥无伤病表球员；多家公司赔率约-225到-240；预测2-0；列出双方定位球","支持墨西哥胜和定位球路径","MEX +1pp"
+"墨西哥 vs 南非","Sports Mole preview","https://www.sportsmole.co.uk/football/mexico/world-cup-2026/preview/mexico-vs-south-africa-prediction-team-news-lineups_598869.html","Quinones赛季进球爆发；Modiba完整训练；Appollis世预赛直接参与6球","增强关键球员触发规则","no major change"
+"韩国 vs 捷克","ESPN preview","https://www.espn.com/soccer/story/_/id/49009977/fifa-world-cup-2026-south-korea-vs-czechia-kickoff-how-watch-stats-team-news","捷克翼卫传中找Schick/Chory/Soucek；Kim Min-jae必须处理高点和定位球","强化捷克定位球路径和Kim阈值","keep 1-1"
+"韩国 vs 捷克","Sports Mole preview","https://www.sportsmole.co.uk/football/south-korea/world-cup-2026/preview/south-korea-vs-czech-republic-prediction-team-news-lineups_598881.html","韩国世预赛40球8失球；捷克一半资格赛进球来自定位球；Schick大赛7场6球；预测1-1","双方强点互相抵消","keep 40/29/31"
+"韩国 vs 捷克","Opta Analyst Korea preview","https://theanalyst.com/articles/south-korea-tactical-flexibility-preview-world-cup-2026","韩国预选赛仅允许6.6 xG；Son预选赛10球但MLS本季13场0球8助；Lee Kang-in创造37次机会；Kim空中对抗74.4%","增强韩国防守基础但限制过度上调","keep 40/29/31"
+"首日四队","RotoWire set pieces","https://www.rotowire.com/soccer/article/2026-world-cup-penalty-corner-and-free-kick-takers-by-team-114076","列出Group A点球、角球、任意球主罚者","首发后检查主罚者是否在场","update player triggers"
+"首日全体球员","Guardian player guide","https://www.theguardian.com/football/ng-interactive/2026/jun/04/world-cup-2026-complete-player-guide","提供全1248名球员公开指南入口","可补背景但不是逐场事件数据","search layer only"

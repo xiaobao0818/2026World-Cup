@@ -1,0 +1,3 @@
+match_id,match,market_consensus_a,market_consensus_draw,market_consensus_b,poisson_lambda_a,poisson_lambda_b,poisson_a,poisson_draw,poisson_b,player_layer_signal,search_signal,environment_signal,final_a,final_draw,final_b,final_under25,final_btts_yes,confidence
+M1,墨西哥 vs 南非,0.67,0.215,0.115,1.76,0.58,0.66,0.223,0.117,墨西哥26/26结构化覆盖，13人逐场出场、8人Big5；南非20/26结构化覆盖但逐场/Big5均只有1人，按不确定性处理。,Covers/Kalshi强推墨西哥，SportsMole给2-1，天气/海拔支持低比分。,墨西哥主场+2245m；南非Pachuca适应但揭幕战客场。,0.66,0.22,0.12,0.58,0.37,B
+M2,韩国 vs 捷克,0.355,0.304,0.341,1.24,1.1,0.394,0.28,0.326,韩国25/26结构化覆盖，Son/Lee/Hwang/Kim核心Big5层强；捷克26/26结构化、25人逐场出场、Schick/Soucek/Coufal等高覆盖。,RotoWire轻倾韩国1-0，SportsMole倾向1-1，市场近五五开且捷克不弱。,韩国Guadalajara基地加分；捷克Dallas/Mansfield转场扣分；高湿小雨提高定位球和低比分。,0.39,0.29,0.32,0.59,0.47,C+

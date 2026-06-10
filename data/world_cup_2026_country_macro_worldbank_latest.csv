@@ -1,0 +1,49 @@
+team,world_bank_country_code,proxy_scope,gdp_current_usd_year,gdp_current_usd,gdp_per_capita_usd_year,gdp_per_capita_usd,population_year,population,source,source_url
+Algeria,DZA,national,2024,269322281664.773,2024,5752.99076651465,2024,46814308,World Bank Indicators API,https://api.worldbank.org/v2/
+Argentina,ARG,national,2024,638365455340.04,2024,13969.7836603737,2024,45696159,World Bank Indicators API,https://api.worldbank.org/v2/
+Australia,AUS,national,2024,1757022451652.83,2024,64603.9856308464,2024,27196812,World Bank Indicators API,https://api.worldbank.org/v2/
+Austria,AUT,national,2024,534790720466.822,2024,58268.8787651601,2024,9177982,World Bank Indicators API,https://api.worldbank.org/v2/
+Belgium,BEL,national,2024,671370081636.406,2024,56614.5679499036,2024,11858610,World Bank Indicators API,https://api.worldbank.org/v2/
+Bosnia and Herzegovina,BIH,national,2024,29613572022.8993,2024,9358.78768951134,2024,3164253,World Bank Indicators API,https://api.worldbank.org/v2/
+Brazil,BRA,national,2024,2185821648943.86,2024,10310.5488778166,2024,211998573,World Bank Indicators API,https://api.worldbank.org/v2/
+Canada,CAN,national,2024,2243636826633.76,2024,54340.3477224733,2024,41288599,World Bank Indicators API,https://api.worldbank.org/v2/
+Cape Verde,CPV,national,2024,2725414150.72735,2024,5192.48157325878,2024,524877,World Bank Indicators API,https://api.worldbank.org/v2/
+Colombia,COL,national,2024,418818154879.271,2024,7919.20886825345,2024,52886363,World Bank Indicators API,https://api.worldbank.org/v2/
+Croatia,HRV,national,2024,92983810328.9088,2024,24050.4397933135,2024,3866200,World Bank Indicators API,https://api.worldbank.org/v2/
+Curaçao,CUW,national,2024,3561178196.20713,2024,22832.8953958667,2024,155967,World Bank Indicators API,https://api.worldbank.org/v2/
+Czechia,CZE,national,2024,347034062928.479,2024,31823.3078290564,2024,10905028,World Bank Indicators API,https://api.worldbank.org/v2/
+Côte d'Ivoire,CIV,national,2024,87113179149.284,2024,2727.8935220697,2024,31934230,World Bank Indicators API,https://api.worldbank.org/v2/
+DR Congo,COD,national,2024,70962185790.7094,2024,649.383338556725,2024,109276265,World Bank Indicators API,https://api.worldbank.org/v2/
+Ecuador,ECU,national,2024,124676074700,2024,6874.705739766,2024,18135478,World Bank Indicators API,https://api.worldbank.org/v2/
+Egypt,EGY,national,2024,389059911003.566,2024,3338.47371395895,2024,116538258,World Bank Indicators API,https://api.worldbank.org/v2/
+England,GBR,UK proxy for England football association,2024,3686033044482.13,2024,53246.3676145108,2024,69226000,World Bank Indicators API,https://api.worldbank.org/v2/
+France,FRA,national,2024,3160442622465.08,2024,46103.0840855884,2024,68551653,World Bank Indicators API,https://api.worldbank.org/v2/
+Germany,DEU,national,2024,4685592577804.69,2024,56103.7323182554,2024,83516593,World Bank Indicators API,https://api.worldbank.org/v2/
+Ghana,GHA,national,2024,82308110386.4641,2024,2390.77237652715,2024,34427414,World Bank Indicators API,https://api.worldbank.org/v2/
+Haiti,HTI,national,2024,25224154990.7946,2024,2142.62330526788,2024,11772557,World Bank Indicators API,https://api.worldbank.org/v2/
+Iran,IRN,national,2024,475252089215.416,2024,5190.16959024821,2024,91567738,World Bank Indicators API,https://api.worldbank.org/v2/
+Iraq,IRQ,national,2024,279641257615.385,2024,6073.61032342708,2024,46042015,World Bank Indicators API,https://api.worldbank.org/v2/
+Japan,JPN,national,2024,4027597523550.58,2024,32487.0778047567,2024,123975371,World Bank Indicators API,https://api.worldbank.org/v2/
+Jordan,JOR,national,2024,53352289577.4648,2024,4618.09592498567,2024,11552876,World Bank Indicators API,https://api.worldbank.org/v2/
+Mexico,MEX,national,2024,1856365616165.94,2024,14185.7812248529,2024,130861007,World Bank Indicators API,https://api.worldbank.org/v2/
+Morocco,MAR,national,2024,160610994054.734,2024,4153.1943359375,2024,38081173,World Bank Indicators API,https://api.worldbank.org/v2/
+Netherlands,NLD,national,2024,1214927698572.66,2024,67520.4218956281,2024,17993485,World Bank Indicators API,https://api.worldbank.org/v2/
+New Zealand,NZL,national,2024,260172385097.616,2024,49205.1792146792,2024,5287500,World Bank Indicators API,https://api.worldbank.org/v2/
+Norway,NOR,national,2024,483592648313.301,2024,86785.4334489176,2024,5572279,World Bank Indicators API,https://api.worldbank.org/v2/
+Panama,PAN,national,2024,86523959131.7472,2024,19161.2188501596,2024,4515577,World Bank Indicators API,https://api.worldbank.org/v2/
+Paraguay,PRY,national,2024,44458118397.4445,2024,6416.09708970845,2024,6929153,World Bank Indicators API,https://api.worldbank.org/v2/
+Portugal,PRT,national,2024,313271185085.102,2024,29292.242104753,2024,10694681,World Bank Indicators API,https://api.worldbank.org/v2/
+Qatar,QAT,national,2024,219162637362.637,2024,76688.6941743178,2024,2857822,World Bank Indicators API,https://api.worldbank.org/v2/
+Saudi Arabia,SAU,national,2024,1239804533333.33,2024,35121.6628687742,2024,35300280,World Bank Indicators API,https://api.worldbank.org/v2/
+Scotland,GBR,UK proxy for Scotland football association,2024,3686033044482.13,2024,53246.3676145108,2024,69226000,World Bank Indicators API,https://api.worldbank.org/v2/
+Senegal,SEN,national,2024,32808056600.9436,2024,1773.21829923448,2024,18501984,World Bank Indicators API,https://api.worldbank.org/v2/
+South Africa,ZAF,national,2024,401144998373.585,2024,6267.186814093,2024,64007187,World Bank Indicators API,https://api.worldbank.org/v2/
+South Korea,KOR,national,2024,1875388209406.8,2024,36238.639908315,2024,51751065,World Bank Indicators API,https://api.worldbank.org/v2/
+Spain,ESP,national,2024,1725671652742.19,2024,35326.7683069278,2024,48848840,World Bank Indicators API,https://api.worldbank.org/v2/
+Sweden,SWE,national,2024,603715224265.798,2024,57117.4877440616,2024,10569709,World Bank Indicators API,https://api.worldbank.org/v2/
+Switzerland,CHE,national,2024,936564198048.516,2024,103998.186685604,2024,9005582,World Bank Indicators API,https://api.worldbank.org/v2/
+Tunisia,TUN,national,2024,51332285656.5422,2024,4181.13789301228,2024,12277109,World Bank Indicators API,https://api.worldbank.org/v2/
+Turkey,TUR,national,2024,1359123768774.12,2024,15892.7157287241,2024,85518661,World Bank Indicators API,https://api.worldbank.org/v2/
+USA,USA,national,2024,28750956130731.2,2024,84534.0407841548,2024,340110988,World Bank Indicators API,https://api.worldbank.org/v2/
+Uruguay,URY,national,2024,80961511073.5797,2024,23906.5133029408,2024,3386588,World Bank Indicators API,https://api.worldbank.org/v2/
+Uzbekistan,UZB,national,2024,114965293466.611,2024,3161.70010632875,2024,36361859,World Bank Indicators API,https://api.worldbank.org/v2/

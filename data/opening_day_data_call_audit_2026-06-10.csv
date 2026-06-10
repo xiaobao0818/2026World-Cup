@@ -1,0 +1,19 @@
+factor,status,primary_files,how_used,quality
+过往两届世界杯数据,已采集,data/worldcup_2018_2022_team_match_summary_statsbomb.csv; data/worldcup_2018_2022_player_match_summary_statsbomb.csv,StatsBomb Open Data派生；用于世界杯节奏、进球、牌、换人和历史抗压基线。,A
+每名球员近4年逐场数据,部分完成且已标置信,data/world_cup_2026_players_transfermarkt_appearances_last4_matches.csv; data/world_cup_2026_players_transfermarkt_lineups_last4.csv; data/world_cup_2026_players_transfermarkt_events_last4.csv,公开Player-scores/Transfermarkt层覆盖1074名球员阵容、860名逐场出场、1048名事件；不是授权Opta/Wyscout级全事件数据。,B-/coverage variable
+球员归档与读取,已完成基础层,data/world_cup_2026_players_public_roster_guardian.csv; data/world_cup_2026_player_data_coverage_status.csv; profiles/players/2026-06-10_首日关键球员影响卡.md,1248名球员基础档案、覆盖状态、关键球员影响卡。,A-
+教练完整履历,已建档,profiles/coaches/*.md,四队教练档案已建，后续每轮补充近期发布会和战术变化。,B+
+国际政治因素,监控型低权重,data/opening_day_external_search_refresh_2026-06-10.csv,只在签证、安保、外交冲突、制裁、抗议影响旅行/备战时触发；不作为常规强因子。,C+ trigger
+国家经济情况,已采集宏观层,data/world_cup_2026_country_macro_worldbank_latest.csv,World Bank宏观快照用于长期足球生态背景，单场权重低。,B
+赛程场地长途奔袭休息,已采集并重算,data/opening_day_external_search_refresh_2026-06-10.csv,FIFA基地营确认韩国Guadalajara、捷克Dallas/Mansfield、南非Pachuca、墨西哥Mexico City。,A-
+天气与球员天气适应,天气已实时；个人适应待扩展,data/opening_day_external_search_refresh_2026-06-10.csv,Open-Meteo实时天气已接入；球员级历史天气适应尚无完整逐场天气映射，先用联赛/地区经验近似。,B-/needs player-weather join
+海拔/环境因素,已接入,data/opening_day_external_search_refresh_2026-06-10.csv,Mexico City约2245m，Guadalajara约1675m；与基地适应共同建模。,A-
+主客场作战因素,已接入,data/team_power_baseline_2026-06-10.csv,墨西哥主场强变量，韩国无主场但基地接近比赛地。,A-
+赔率因素,已刷新,data/opening_day_external_search_refresh_2026-06-10.csv,Covers/Kalshi与RotoWire多家公司赔率接入，使用去水市场概率作校准基线。,B+
+网络热度因素,可搜索但低可信,data/opening_day_external_search_refresh_2026-06-10.csv,目前以新闻密度、主场政策、预览数量近似；Google Trends/社媒API若无授权不做强量化。,C
+每日赛后完整数据,流程已定义待比赛后执行,01_每日运行流程.md; 05_赛后复盘模板.md,赛后补比分、首发、换人、牌、xG/射门/定位球质量，写入观察日志和预测台账。,B+ pending
+首发阵容因素,预计首发已采；官方首发待临场,data/opening_day_external_search_refresh_2026-06-10.csv; data/opening_day_full_data_key_player_summary_2026-06-10.csv,Covers/SportsMole/RotoWire预计首发已接入；官方首发赛前1小时必须重算。,B+ live
+替补因素,已部分量化,data/world_cup_2026_players_transfermarkt_lineups_last4_aggregate.csv; data/opening_day_full_data_key_player_summary_2026-06-10.csv,用替补名单次数、事件进球助攻、关键替补球员触发规则衡量。,B
+伤停与停赛,已搜索刷新,data/opening_day_external_search_refresh_2026-06-10.csv,墨西哥/南非公开源显示无新增伤病；韩国Bae疑问、Cho Yu-min伤缺；需临场复核。,B+ live
+定位球/裁判/纪律,已作为补充强因子,data/opening_day_external_search_refresh_2026-06-10.csv; data/opening_day_full_data_key_player_summary_2026-06-10.csv,捷克定位球是韩国战核心；南非/Mexico set-piece takers纳入首发触发；裁判需赛前确认。,B
+数据质量与不确定性,已纳入置信度,data/opening_day_full_data_team_summary_2026-06-10.csv,南非逐场层缺口大，转为置信度惩罚；不将缺数据直接等同实力弱。,A-

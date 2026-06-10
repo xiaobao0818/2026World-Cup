@@ -1,0 +1,65 @@
+season,team,matches,goals_for,goals_against,xg_for,xg_against,shots_for,shots_on_target_for,open_play_xg_for,set_piece_xg_for,penalty_xg_for,pressures,counterpressures,pass_completion_pct,source,source_url
+2018,Argentina,4,6,9,5.5958,5.8071,58,17,4.6312,0.1809,0.7835,634,161,82.65,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Australia,3,2,5,4.0215,2.9124,34,9,2.3825,0.0720,1.5670,525,97,82.02,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Belgium,7,16,6,12.7245,9.3344,108,36,11.7639,0.1770,0.7835,1432,227,84.73,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Brazil,5,8,3,12.3124,2.5672,103,39,12.2542,0.0582,0.0000,868,167,85.38,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Colombia,4,6,3,7.2268,9.9576,46,16,3.2443,0.0649,3.9175,754,169,76.71,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Costa Rica,3,2,5,2.3309,6.3087,28,9,1.5474,0.0000,0.7835,363,53,75.73,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Croatia,7,14,9,19.4774,15.3602,124,39,9.8797,0.1959,9.4020,1150,243,78.16,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Denmark,4,3,2,6.8890,9.8444,45,17,2.8868,0.0846,3.9175,677,96,76.48,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Egypt,3,2,6,2.9857,5.4678,31,6,2.2022,0.0000,0.7835,508,85,74.77,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,England,7,12,8,15.7975,12.0359,101,30,9.1471,0.3825,6.2680,1365,238,83.14,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,France,7,14,6,8.7986,5.9312,82,29,6.1700,0.2780,2.3505,1314,214,79.78,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Germany,3,2,4,6.3238,3.5831,73,20,6.2603,0.0635,0.0000,448,99,85.51,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Iceland,3,2,5,4.7170,4.0666,36,11,3.0879,0.0621,1.5670,693,102,65.44,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Iran,3,2,2,2.7011,4.7786,23,4,1.8930,0.0244,0.7835,604,78,59.38,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Japan,4,6,7,4.8873,6.6431,44,16,4.0977,0.0061,0.7835,661,106,81.49,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Mexico,4,3,6,5.0644,9.2320,62,13,4.1562,0.1247,0.7835,676,119,81.21,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Morocco,3,2,4,3.5861,4.1871,39,10,3.5435,0.0426,0.0000,536,89,76.55,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Nigeria,3,3,4,3.3798,4.0973,39,9,2.5501,0.0462,0.7835,586,86,73.82,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Panama,3,2,11,2.3962,7.2329,24,8,2.3347,0.0615,0.0000,576,78,78.70,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Peru,3,2,2,2.8880,4.6133,33,11,2.0757,0.0288,0.7835,482,88,79.49,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Poland,3,2,5,3.1972,3.7053,32,7,3.1265,0.0707,0.0000,502,109,79.77,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Portugal,4,6,6,4.8376,5.1690,58,13,2.8838,0.3868,1.5670,650,132,80.63,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Russia,5,11,7,11.9718,15.3555,59,27,4.0623,0.0745,7.8350,1027,132,68.96,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Saudi Arabia,3,2,7,3.0681,4.0127,35,9,1.3493,0.1518,1.5670,492,98,84.48,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Senegal,3,4,4,3.6670,2.3094,29,11,3.6100,0.0569,0.0000,577,73,73.05,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Serbia,3,2,4,4.0944,3.5731,35,6,4.0849,0.0095,0.0000,790,132,75.83,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,South Korea,3,3,3,3.0108,6.5991,34,11,2.9650,0.0458,0.0000,667,83,75.12,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Spain,4,7,6,11.8210,7.4733,77,25,7.7146,0.1890,3.9175,617,162,89.39,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Sweden,5,6,4,7.3655,4.6344,58,21,5.5641,0.2344,1.5670,1027,124,70.70,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Switzerland,4,5,5,3.7821,5.5068,55,13,3.7297,0.0524,0.0000,706,151,82.90,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Tunisia,3,5,8,4.9864,8.6536,38,12,4.2029,0.0000,0.7835,684,121,81.32,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2018,Uruguay,5,7,3,7.4000,2.3526,63,20,7.1080,0.2919,0.0000,870,151,77.51,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Argentina,7,15,8,20.9885,11.2873,110,56,9.8191,0.2004,10.9690,980,214,85.35,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Australia,4,4,6,1.5781,6.4415,26,8,1.5781,0.0000,0.0000,549,95,74.46,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Belgium,3,1,2,3.6944,4.2323,35,10,3.6870,0.0074,0.0000,309,62,85.59,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Brazil,5,8,3,13.6365,4.9470,99,46,9.4485,0.2705,3.9175,605,143,86.86,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Cameroon,3,4,4,3.0668,5.5428,28,16,3.0598,0.0070,0.0000,403,92,76.92,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Canada,3,2,7,3.9286,3.7066,35,5,3.1331,0.0120,0.7835,380,85,83.90,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Costa Rica,3,3,11,1.2341,7.8515,11,6,1.2341,0.0000,0.0000,435,69,75.87,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Croatia,7,8,7,13.1698,15.0404,87,33,6.8942,0.0075,6.2680,949,203,84.15,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Denmark,3,1,3,3.1923,3.4632,35,11,3.1923,0.0000,0.0000,337,65,83.66,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Ecuador,3,4,3,3.8068,2.1162,30,11,3.0016,0.0216,0.7835,417,91,79.68,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,England,5,13,4,8.7359,3.9902,63,28,6.9330,0.2358,1.5670,485,134,86.47,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,France,7,16,8,14.9559,12.5789,106,38,10.1819,0.0730,4.7010,905,157,83.83,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Germany,3,6,5,8.2311,2.9235,68,24,7.3940,0.0536,0.7835,384,90,85.74,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Ghana,3,5,7,3.3532,5.1013,25,10,2.5697,0.0000,0.7835,412,90,79.01,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Iran,3,4,7,3.8305,3.7725,33,10,3.0470,0.0000,0.7835,452,74,70.40,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Japan,4,5,4,7.3836,7.8135,48,18,4.0638,0.1859,3.1340,692,87,77.52,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Mexico,3,2,3,3.0576,2.5392,41,15,2.8864,0.1712,0.0000,382,72,77.21,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Morocco,7,6,5,8.6784,9.0294,66,22,5.4141,0.1304,3.1340,1085,203,80.00,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Netherlands,5,10,4,8.9113,9.9951,48,21,4.9137,0.0802,3.9175,730,120,83.23,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Poland,4,3,5,4.6632,6.7042,31,7,3.0536,0.0426,1.5670,463,95,78.15,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Portugal,5,12,6,7.3127,5.6395,66,26,5.6902,0.0556,1.5670,530,133,84.85,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Qatar,3,1,7,1.4080,3.7710,20,6,1.4080,0.0000,0.0000,375,58,81.08,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Saudi Arabia,3,3,5,3.2016,6.5479,30,9,2.2786,0.1394,0.7835,393,74,73.95,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Senegal,4,5,7,4.2748,4.1057,50,12,3.4371,0.0542,0.7835,512,83,79.13,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Serbia,3,5,8,3.0904,7.2977,32,9,3.0904,0.0000,0.0000,360,69,78.91,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,South Korea,4,5,8,3.6046,5.8329,48,18,3.5461,0.0585,0.0000,515,103,81.30,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Spain,4,9,3,7.1046,6.0092,51,19,3.9620,0.0086,3.1340,445,138,90.44,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Switzerland,4,5,9,6.0904,5.0091,37,13,6.0665,0.0239,0.0000,444,109,82.21,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Tunisia,3,1,1,2.4104,2.4026,32,8,2.4104,0.0000,0.0000,361,72,75.11,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,United States,4,3,4,3.9386,4.2586,46,13,3.8582,0.0804,0.0000,537,112,82.78,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Uruguay,3,2,2,3.2706,3.0994,33,10,3.2276,0.0429,0.0000,374,68,78.74,StatsBomb Open Data,https://github.com/statsbomb/open-data
+2022,Wales,3,1,6,2.2189,4.9720,24,8,1.4041,0.0313,0.7835,354,63,77.68,StatsBomb Open Data,https://github.com/statsbomb/open-data
