@@ -1,0 +1,5444 @@
+{
+  "boxscore": {
+    "form": [
+      {
+        "displayOrder": 1,
+        "team": {
+          "id": "469",
+          "uid": "s:600~t:469",
+          "displayName": "Iran",
+          "abbreviation": "IRN",
+          "links": [
+            {
+              "href": "https://www.espn.com/soccer/team/_/id/469/iran",
+              "text": "Clubhouse"
+            },
+            {
+              "href": "https://www.espn.com/soccer/team/fixtures/_/id/469/iran",
+              "text": "Fixtures"
+            }
+          ],
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/irn.png",
+          "logos": [
+            {
+              "href": "https://a.espncdn.com/i/teamlogos/countries/500/irn.png",
+              "width": 500,
+              "height": 500,
+              "alt": "",
+              "rel": [
+                "full",
+                "default"
+              ],
+              "lastUpdated": "2018-06-05T12:06Z"
+            },
+            {
+              "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/irn.png",
+              "width": 500,
+              "height": 500,
+              "alt": "",
+              "rel": [
+                "full",
+                "dark"
+              ],
+              "lastUpdated": "2018-06-05T12:06Z"
+            }
+          ]
+        },
+        "events": [
+          {
+            "id": "401874358",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/match/_/gameId/401874358/mali-iran",
+                "text": "Summary"
+              }
+            ],
+            "atVs": "vs",
+            "gameDate": "2026-06-04T16:30Z",
+            "score": "2-0",
+            "homeTeamId": "469",
+            "awayTeamId": "2849",
+            "homeTeamScore": "2",
+            "awayTeamScore": "0",
+            "homeAggregateScore": "0",
+            "awayAggregateScore": "0",
+            "homeShootoutScore": "0",
+            "awayShootoutScore": "0",
+            "gameResult": "W",
+            "competitionName": "2026 International Friendly",
+            "leagueName": "International Friendly",
+            "leagueAbbreviation": "Men's International Friendly",
+            "opponent": {
+              "id": "2849",
+              "uid": "s:600~t:2849",
+              "displayName": "Mali",
+              "abbreviation": "MLI",
+              "links": [
+                {
+                  "href": "https://www.espn.com/soccer/team/_/id/2849/mali",
+                  "text": "Clubhouse"
+                },
+                {
+                  "href": "https://www.espn.com/soccer/team/fixtures/_/id/2849/mali",
+                  "text": "Fixtures"
+                }
+              ],
+              "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mli.png",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500/mli.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2018-06-05T12:06Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/mli.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2018-06-05T12:06Z"
+                }
+              ]
+            },
+            "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/mli.png"
+          },
+          {
+            "id": "401872547",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/match/_/gameId/401872547/gambia-iran",
+                "text": "Summary"
+              }
+            ],
+            "atVs": "vs",
+            "gameDate": "2026-05-29T15:30Z",
+            "score": "0-0",
+            "homeTeamId": "469",
+            "awayTeamId": "7368",
+            "homeTeamScore": "0",
+            "awayTeamScore": "0",
+            "homeAggregateScore": "0",
+            "awayAggregateScore": "0",
+            "homeShootoutScore": "0",
+            "awayShootoutScore": "0",
+            "gameResult": "W",
+            "matchNote": "Behind Closed Doors",
+            "competitionName": "2026 International Friendly",
+            "leagueName": "International Friendly",
+            "leagueAbbreviation": "Men's International Friendly",
+            "opponent": {
+              "id": "7368",
+              "uid": "s:600~t:7368",
+              "displayName": "Gambia",
+              "abbreviation": "GAM",
+              "links": [
+                {
+                  "href": "https://www.espn.com/soccer/team/_/id/7368/gambia",
+                  "text": "Clubhouse"
+                },
+                {
+                  "href": "https://www.espn.com/soccer/team/fixtures/_/id/7368/gambia",
+                  "text": "Fixtures"
+                }
+              ],
+              "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gam.png",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500/gam.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2018-06-05T12:06Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/gam.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2018-06-05T12:06Z"
+                }
+              ]
+            },
+            "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/gam.png"
+          },
+          {
+            "id": "401861778",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/match/_/gameId/401861778/costa-rica-iran",
+                "text": "Summary"
+              }
+            ],
+            "atVs": "vs",
+            "gameDate": "2026-03-31T13:00Z",
+            "score": "5-0",
+            "homeTeamId": "469",
+            "awayTeamId": "214",
+            "homeTeamScore": "5",
+            "awayTeamScore": "0",
+            "homeAggregateScore": "0",
+            "awayAggregateScore": "0",
+            "homeShootoutScore": "0",
+            "awayShootoutScore": "0",
+            "gameResult": "W",
+            "competitionName": "2026 International Friendly",
+            "leagueName": "International Friendly",
+            "leagueAbbreviation": "Men's International Friendly",
+            "opponent": {
+              "id": "214",
+              "uid": "s:600~t:214",
+              "displayName": "Costa Rica",
+              "abbreviation": "CRC",
+              "links": [
+                {
+                  "href": "https://www.espn.com/soccer/team/_/id/214/costa-rica",
+                  "text": "Clubhouse"
+                },
+                {
+                  "href": "https://www.espn.com/soccer/team/fixtures/_/id/214/costa-rica",
+                  "text": "Fixtures"
+                }
+              ],
+              "logo": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2023-10-25T16:20Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/crc.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2023-10-25T16:21Z"
+                }
+              ]
+            },
+            "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png"
+          },
+          {
+            "id": "401861777",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/match/_/gameId/401861777/nigeria-iran",
+                "text": "Summary"
+              }
+            ],
+            "atVs": "vs",
+            "gameDate": "2026-03-27T12:30Z",
+            "score": "2-1",
+            "homeTeamId": "469",
+            "awayTeamId": "657",
+            "homeTeamScore": "1",
+            "awayTeamScore": "2",
+            "homeAggregateScore": "0",
+            "awayAggregateScore": "0",
+            "homeShootoutScore": "0",
+            "awayShootoutScore": "0",
+            "gameResult": "L",
+            "competitionName": "2026 International Friendly",
+            "opponent": {
+              "id": "657",
+              "uid": "s:600~t:657",
+              "displayName": "Nigeria",
+              "abbreviation": "NGA",
+              "links": [
+                {
+                  "href": "https://www.espn.com/soccer/team/_/id/657/nigeria",
+                  "text": "Clubhouse"
+                },
+                {
+                  "href": "https://www.espn.com/soccer/team/fixtures/_/id/657/nigeria",
+                  "text": "Fixtures"
+                }
+              ],
+              "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nga.png",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500/nga.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2023-10-25T16:21Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/nga.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2023-10-25T16:21Z"
+                }
+              ]
+            },
+            "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/nga.png",
+            "leagueName": "International Friendly",
+            "leagueAbbreviation": "Men's International Friendly"
+          },
+          {
+            "id": "761122",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/match/_/gameId/761122/iran-uzbekistan",
+                "text": "Summary"
+              }
+            ],
+            "atVs": "@",
+            "gameDate": "2025-11-18T16:00Z",
+            "score": "0-0",
+            "homeTeamId": "2570",
+            "awayTeamId": "469",
+            "homeTeamScore": "0",
+            "awayTeamScore": "0",
+            "homeAggregateScore": "0",
+            "awayAggregateScore": "0",
+            "homeShootoutScore": "4",
+            "awayShootoutScore": "3",
+            "gameResult": "L",
+            "competitionName": "2025 International Friendly",
+            "leagueName": "International Friendly",
+            "leagueAbbreviation": "Men's International Friendly",
+            "opponent": {
+              "id": "2570",
+              "uid": "s:600~t:2570",
+              "displayName": "Uzbekistan",
+              "abbreviation": "UZB",
+              "links": [
+                {
+                  "href": "https://www.espn.com/soccer/team/_/id/2570/uzbekistan",
+                  "text": "Clubhouse"
+                },
+                {
+                  "href": "https://www.espn.com/soccer/team/fixtures/_/id/2570/uzbekistan",
+                  "text": "Fixtures"
+                }
+              ],
+              "logo": "https://a.espncdn.com/i/teamlogos/countries/500/uzb.png",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500/uzb.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2018-06-05T12:07Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/uzb.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2018-06-05T12:06Z"
+                }
+              ]
+            },
+            "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/uzb.png"
+          }
+        ]
+      },
+      {
+        "displayOrder": 2,
+        "team": {
+          "id": "2666",
+          "uid": "s:600~t:2666",
+          "displayName": "New Zealand",
+          "abbreviation": "NZL",
+          "links": [
+            {
+              "href": "https://www.espn.com/soccer/team/_/id/2666/new-zealand",
+              "text": "Clubhouse"
+            },
+            {
+              "href": "https://www.espn.com/soccer/team/fixtures/_/id/2666/new-zealand",
+              "text": "Fixtures"
+            }
+          ],
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nzl.png",
+          "logos": [
+            {
+              "href": "https://a.espncdn.com/i/teamlogos/countries/500/nzl.png",
+              "width": 500,
+              "height": 500,
+              "alt": "",
+              "rel": [
+                "full",
+                "default"
+              ],
+              "lastUpdated": "2023-10-25T16:21Z"
+            },
+            {
+              "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/nzl.png",
+              "width": 500,
+              "height": 500,
+              "alt": "",
+              "rel": [
+                "full",
+                "dark"
+              ],
+              "lastUpdated": "2023-10-25T16:21Z"
+            }
+          ]
+        },
+        "events": [
+          {
+            "id": "401860828",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/match/_/gameId/401860828/new-zealand-england",
+                "text": "Summary"
+              }
+            ],
+            "atVs": "@",
+            "gameDate": "2026-06-06T20:00Z",
+            "score": "1-0",
+            "homeTeamId": "448",
+            "awayTeamId": "2666",
+            "homeTeamScore": "1",
+            "awayTeamScore": "0",
+            "homeAggregateScore": "0",
+            "awayAggregateScore": "0",
+            "homeShootoutScore": "0",
+            "awayShootoutScore": "0",
+            "gameResult": "L",
+            "competitionName": "2026 International Friendly",
+            "leagueName": "International Friendly",
+            "leagueAbbreviation": "Men's International Friendly",
+            "opponent": {
+              "id": "448",
+              "uid": "s:600~t:448",
+              "displayName": "England",
+              "abbreviation": "ENG",
+              "links": [
+                {
+                  "href": "https://www.espn.com/soccer/team/_/id/448/england",
+                  "text": "Clubhouse"
+                },
+                {
+                  "href": "https://www.espn.com/soccer/team/fixtures/_/id/448/england",
+                  "text": "Fixtures"
+                }
+              ],
+              "logo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2023-10-25T16:19Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/eng.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2023-10-25T16:22Z"
+                }
+              ]
+            },
+            "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png"
+          },
+          {
+            "id": "401871830",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/match/_/gameId/401871830/new-zealand-haiti",
+                "text": "Summary"
+              }
+            ],
+            "atVs": "@",
+            "gameDate": "2026-06-03T00:36Z",
+            "score": "4-0",
+            "homeTeamId": "2654",
+            "awayTeamId": "2666",
+            "homeTeamScore": "4",
+            "awayTeamScore": "0",
+            "homeAggregateScore": "0",
+            "awayAggregateScore": "0",
+            "homeShootoutScore": "0",
+            "awayShootoutScore": "0",
+            "gameResult": "L",
+            "competitionName": "2026 International Friendly",
+            "leagueName": "International Friendly",
+            "leagueAbbreviation": "Men's International Friendly",
+            "opponent": {
+              "id": "2654",
+              "uid": "s:600~t:2654",
+              "displayName": "Haiti",
+              "abbreviation": "HAI",
+              "links": [
+                {
+                  "href": "https://www.espn.com/soccer/team/_/id/2654/haiti",
+                  "text": "Clubhouse"
+                },
+                {
+                  "href": "https://www.espn.com/soccer/team/fixtures/_/id/2654/haiti",
+                  "text": "Fixtures"
+                }
+              ],
+              "logo": "https://a.espncdn.com/i/teamlogos/countries/500/hai.png",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500/hai.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2018-06-05T12:06Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/hai.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2018-06-05T12:06Z"
+                }
+              ]
+            },
+            "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/hai.png"
+          },
+          {
+            "id": "401856420",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/match/_/gameId/401856420/chile-new-zealand",
+                "text": "Summary"
+              }
+            ],
+            "atVs": "vs",
+            "gameDate": "2026-03-30T06:00Z",
+            "score": "4-1",
+            "homeTeamId": "2666",
+            "awayTeamId": "207",
+            "homeTeamScore": "4",
+            "awayTeamScore": "1",
+            "homeAggregateScore": "0",
+            "awayAggregateScore": "0",
+            "homeShootoutScore": "0",
+            "awayShootoutScore": "0",
+            "gameResult": "W",
+            "competitionName": "2026 International Friendly",
+            "opponent": {
+              "id": "207",
+              "uid": "s:600~t:207",
+              "displayName": "Chile",
+              "abbreviation": "CHI",
+              "links": [
+                {
+                  "href": "https://www.espn.com/soccer/team/_/id/207/chile",
+                  "text": "Clubhouse"
+                },
+                {
+                  "href": "https://www.espn.com/soccer/team/fixtures/_/id/207/chile",
+                  "text": "Fixtures"
+                }
+              ],
+              "logo": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2023-10-25T16:20Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/chi.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2023-10-25T16:21Z"
+                }
+              ]
+            },
+            "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
+            "leagueName": "International Friendly",
+            "leagueAbbreviation": "Men's International Friendly"
+          },
+          {
+            "id": "401856601",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/match/_/gameId/401856601/finland-new-zealand",
+                "text": "Summary"
+              }
+            ],
+            "atVs": "vs",
+            "gameDate": "2026-03-27T06:00Z",
+            "score": "2-0",
+            "homeTeamId": "2666",
+            "awayTeamId": "458",
+            "homeTeamScore": "0",
+            "awayTeamScore": "2",
+            "homeAggregateScore": "0",
+            "awayAggregateScore": "0",
+            "homeShootoutScore": "0",
+            "awayShootoutScore": "0",
+            "gameResult": "L",
+            "competitionName": "2026 International Friendly",
+            "leagueName": "International Friendly",
+            "leagueAbbreviation": "Men's International Friendly",
+            "opponent": {
+              "id": "458",
+              "uid": "s:600~t:458",
+              "displayName": "Finland",
+              "abbreviation": "FIN",
+              "links": [
+                {
+                  "href": "https://www.espn.com/soccer/team/_/id/458/finland",
+                  "text": "Clubhouse"
+                },
+                {
+                  "href": "https://www.espn.com/soccer/team/fixtures/_/id/458/finland",
+                  "text": "Fixtures"
+                }
+              ],
+              "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2023-10-25T16:19Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/fin.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2023-10-25T16:22Z"
+                }
+              ]
+            },
+            "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png"
+          },
+          {
+            "id": "758717",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/match/_/gameId/758717/new-zealand-ecuador",
+                "text": "Summary"
+              }
+            ],
+            "atVs": "@",
+            "gameDate": "2025-11-19T01:30Z",
+            "score": "2-0",
+            "homeTeamId": "209",
+            "awayTeamId": "2666",
+            "homeTeamScore": "2",
+            "awayTeamScore": "0",
+            "homeAggregateScore": "0",
+            "awayAggregateScore": "0",
+            "homeShootoutScore": "0",
+            "awayShootoutScore": "0",
+            "gameResult": "L",
+            "competitionName": "2025 International Friendly",
+            "leagueName": "International Friendly",
+            "leagueAbbreviation": "Men's International Friendly",
+            "opponent": {
+              "id": "209",
+              "uid": "s:600~t:209",
+              "displayName": "Ecuador",
+              "abbreviation": "ECU",
+              "links": [
+                {
+                  "href": "https://www.espn.com/soccer/team/_/id/209/ecuador",
+                  "text": "Clubhouse"
+                },
+                {
+                  "href": "https://www.espn.com/soccer/team/fixtures/_/id/209/ecuador",
+                  "text": "Fixtures"
+                }
+              ],
+              "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ecu.png",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500/ecu.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2023-10-25T16:20Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/ecu.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2023-10-25T16:21Z"
+                }
+              ]
+            },
+            "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/ecu.png"
+          }
+        ]
+      }
+    ],
+    "teams": [
+      {
+        "team": {
+          "id": "469",
+          "uid": "s:600~t:469",
+          "slug": "irn",
+          "location": "Iran",
+          "name": "Iran",
+          "abbreviation": "IRN",
+          "displayName": "Iran",
+          "shortDisplayName": "Iran",
+          "color": "FFFFFF",
+          "alternateColor": "da0000",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/irn.png"
+        },
+        "statistics": [],
+        "displayOrder": 1,
+        "homeAway": "home"
+      },
+      {
+        "team": {
+          "id": "2666",
+          "uid": "s:600~t:2666",
+          "slug": "nzl",
+          "location": "New Zealand",
+          "name": "New Zealand",
+          "abbreviation": "NZL",
+          "displayName": "New Zealand",
+          "shortDisplayName": "New Zealand",
+          "color": "000000",
+          "alternateColor": "ffffff",
+          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nzl.png"
+        },
+        "statistics": [],
+        "displayOrder": 2,
+        "homeAway": "away"
+      }
+    ]
+  },
+  "format": {
+    "regulation": {
+      "periods": 2,
+      "displayName": "Half",
+      "slug": "half",
+      "clock": 2700.0
+    }
+  },
+  "gameInfo": {
+    "venue": {
+      "id": "9115",
+      "guid": "80484b63-6ab4-38ca-8ea0-4043999b5115",
+      "fullName": "SoFi Stadium",
+      "shortName": "SoFi Stadium",
+      "address": {
+        "city": "Inglewood, California",
+        "country": "USA"
+      },
+      "images": []
+    }
+  },
+  "lastFiveGames": [
+    {
+      "displayOrder": 1,
+      "team": {
+        "id": "469",
+        "uid": "s:600~t:469",
+        "displayName": "Iran",
+        "abbreviation": "IRN",
+        "links": [
+          {
+            "href": "https://www.espn.com/soccer/team/_/id/469/iran",
+            "text": "Clubhouse"
+          },
+          {
+            "href": "https://www.espn.com/soccer/team/fixtures/_/id/469/iran",
+            "text": "Fixtures"
+          }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/irn.png",
+        "logos": [
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/countries/500/irn.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "default"
+            ],
+            "lastUpdated": "2018-06-05T12:06Z"
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/irn.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "dark"
+            ],
+            "lastUpdated": "2018-06-05T12:06Z"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "761122",
+          "links": [
+            {
+              "href": "https://www.espn.com/soccer/match/_/gameId/761122/iran-uzbekistan",
+              "text": "Summary"
+            }
+          ],
+          "atVs": "@",
+          "gameDate": "2025-11-18T16:00Z",
+          "score": "0-0",
+          "homeTeamId": "2570",
+          "awayTeamId": "469",
+          "homeTeamScore": "0",
+          "awayTeamScore": "0",
+          "homeAggregateScore": "0",
+          "awayAggregateScore": "0",
+          "homeShootoutScore": "4",
+          "awayShootoutScore": "3",
+          "gameResult": "L",
+          "competitionName": "2025 International Friendly",
+          "leagueName": "International Friendly",
+          "leagueAbbreviation": "Men's International Friendly",
+          "opponent": {
+            "id": "2570",
+            "uid": "s:600~t:2570",
+            "displayName": "Uzbekistan",
+            "abbreviation": "UZB",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/team/_/id/2570/uzbekistan",
+                "text": "Clubhouse"
+              },
+              {
+                "href": "https://www.espn.com/soccer/team/fixtures/_/id/2570/uzbekistan",
+                "text": "Fixtures"
+              }
+            ],
+            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/uzb.png",
+            "logos": [
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500/uzb.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "default"
+                ],
+                "lastUpdated": "2018-06-05T12:07Z"
+              },
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/uzb.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "dark"
+                ],
+                "lastUpdated": "2018-06-05T12:06Z"
+              }
+            ]
+          },
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/uzb.png"
+        },
+        {
+          "id": "401861777",
+          "links": [
+            {
+              "href": "https://www.espn.com/soccer/match/_/gameId/401861777/nigeria-iran",
+              "text": "Summary"
+            }
+          ],
+          "atVs": "vs",
+          "gameDate": "2026-03-27T12:30Z",
+          "score": "2-1",
+          "homeTeamId": "469",
+          "awayTeamId": "657",
+          "homeTeamScore": "1",
+          "awayTeamScore": "2",
+          "homeAggregateScore": "0",
+          "awayAggregateScore": "0",
+          "homeShootoutScore": "0",
+          "awayShootoutScore": "0",
+          "gameResult": "L",
+          "competitionName": "2026 International Friendly",
+          "opponent": {
+            "id": "657",
+            "uid": "s:600~t:657",
+            "displayName": "Nigeria",
+            "abbreviation": "NGA",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/team/_/id/657/nigeria",
+                "text": "Clubhouse"
+              },
+              {
+                "href": "https://www.espn.com/soccer/team/fixtures/_/id/657/nigeria",
+                "text": "Fixtures"
+              }
+            ],
+            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nga.png",
+            "logos": [
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500/nga.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "default"
+                ],
+                "lastUpdated": "2023-10-25T16:21Z"
+              },
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/nga.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "dark"
+                ],
+                "lastUpdated": "2023-10-25T16:21Z"
+              }
+            ]
+          },
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/nga.png",
+          "leagueName": "International Friendly",
+          "leagueAbbreviation": "Men's International Friendly"
+        },
+        {
+          "id": "401861778",
+          "links": [
+            {
+              "href": "https://www.espn.com/soccer/match/_/gameId/401861778/costa-rica-iran",
+              "text": "Summary"
+            }
+          ],
+          "atVs": "vs",
+          "gameDate": "2026-03-31T13:00Z",
+          "score": "5-0",
+          "homeTeamId": "469",
+          "awayTeamId": "214",
+          "homeTeamScore": "5",
+          "awayTeamScore": "0",
+          "homeAggregateScore": "0",
+          "awayAggregateScore": "0",
+          "homeShootoutScore": "0",
+          "awayShootoutScore": "0",
+          "gameResult": "W",
+          "competitionName": "2026 International Friendly",
+          "opponent": {
+            "id": "214",
+            "uid": "s:600~t:214",
+            "displayName": "Costa Rica",
+            "abbreviation": "CRC",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/team/_/id/214/costa-rica",
+                "text": "Clubhouse"
+              },
+              {
+                "href": "https://www.espn.com/soccer/team/fixtures/_/id/214/costa-rica",
+                "text": "Fixtures"
+              }
+            ],
+            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
+            "logos": [
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "default"
+                ],
+                "lastUpdated": "2023-10-25T16:20Z"
+              },
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/crc.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "dark"
+                ],
+                "lastUpdated": "2023-10-25T16:21Z"
+              }
+            ]
+          },
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/crc.png",
+          "leagueName": "International Friendly",
+          "leagueAbbreviation": "Men's International Friendly"
+        },
+        {
+          "id": "401872547",
+          "links": [
+            {
+              "href": "https://www.espn.com/soccer/match/_/gameId/401872547/gambia-iran",
+              "text": "Summary"
+            }
+          ],
+          "atVs": "vs",
+          "gameDate": "2026-05-29T15:30Z",
+          "score": "0-0",
+          "homeTeamId": "469",
+          "awayTeamId": "7368",
+          "homeTeamScore": "0",
+          "awayTeamScore": "0",
+          "homeAggregateScore": "0",
+          "awayAggregateScore": "0",
+          "homeShootoutScore": "0",
+          "awayShootoutScore": "0",
+          "gameResult": "W",
+          "matchNote": "Behind Closed Doors",
+          "competitionName": "2026 International Friendly",
+          "leagueName": "International Friendly",
+          "leagueAbbreviation": "Men's International Friendly",
+          "opponent": {
+            "id": "7368",
+            "uid": "s:600~t:7368",
+            "displayName": "Gambia",
+            "abbreviation": "GAM",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/team/_/id/7368/gambia",
+                "text": "Clubhouse"
+              },
+              {
+                "href": "https://www.espn.com/soccer/team/fixtures/_/id/7368/gambia",
+                "text": "Fixtures"
+              }
+            ],
+            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/gam.png",
+            "logos": [
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500/gam.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "default"
+                ],
+                "lastUpdated": "2018-06-05T12:06Z"
+              },
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/gam.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "dark"
+                ],
+                "lastUpdated": "2018-06-05T12:06Z"
+              }
+            ]
+          },
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/gam.png"
+        },
+        {
+          "id": "401874358",
+          "links": [
+            {
+              "href": "https://www.espn.com/soccer/match/_/gameId/401874358/mali-iran",
+              "text": "Summary"
+            }
+          ],
+          "atVs": "vs",
+          "gameDate": "2026-06-04T16:30Z",
+          "score": "2-0",
+          "homeTeamId": "469",
+          "awayTeamId": "2849",
+          "homeTeamScore": "2",
+          "awayTeamScore": "0",
+          "homeAggregateScore": "0",
+          "awayAggregateScore": "0",
+          "homeShootoutScore": "0",
+          "awayShootoutScore": "0",
+          "gameResult": "W",
+          "competitionName": "2026 International Friendly",
+          "opponent": {
+            "id": "2849",
+            "uid": "s:600~t:2849",
+            "displayName": "Mali",
+            "abbreviation": "MLI",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/team/_/id/2849/mali",
+                "text": "Clubhouse"
+              },
+              {
+                "href": "https://www.espn.com/soccer/team/fixtures/_/id/2849/mali",
+                "text": "Fixtures"
+              }
+            ],
+            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/mli.png",
+            "logos": [
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500/mli.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "default"
+                ],
+                "lastUpdated": "2018-06-05T12:06Z"
+              },
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/mli.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "dark"
+                ],
+                "lastUpdated": "2018-06-05T12:06Z"
+              }
+            ]
+          },
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/mli.png",
+          "leagueName": "International Friendly",
+          "leagueAbbreviation": "Men's International Friendly"
+        }
+      ]
+    },
+    {
+      "displayOrder": 2,
+      "team": {
+        "id": "2666",
+        "uid": "s:600~t:2666",
+        "displayName": "New Zealand",
+        "abbreviation": "NZL",
+        "links": [
+          {
+            "href": "https://www.espn.com/soccer/team/_/id/2666/new-zealand",
+            "text": "Clubhouse"
+          },
+          {
+            "href": "https://www.espn.com/soccer/team/fixtures/_/id/2666/new-zealand",
+            "text": "Fixtures"
+          }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/nzl.png",
+        "logos": [
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/countries/500/nzl.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "default"
+            ],
+            "lastUpdated": "2023-10-25T16:21Z"
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/nzl.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "dark"
+            ],
+            "lastUpdated": "2023-10-25T16:21Z"
+          }
+        ]
+      },
+      "events": [
+        {
+          "id": "758717",
+          "links": [
+            {
+              "href": "https://www.espn.com/soccer/match/_/gameId/758717/new-zealand-ecuador",
+              "text": "Summary"
+            }
+          ],
+          "atVs": "@",
+          "gameDate": "2025-11-19T01:30Z",
+          "score": "2-0",
+          "homeTeamId": "209",
+          "awayTeamId": "2666",
+          "homeTeamScore": "2",
+          "awayTeamScore": "0",
+          "homeAggregateScore": "0",
+          "awayAggregateScore": "0",
+          "homeShootoutScore": "0",
+          "awayShootoutScore": "0",
+          "gameResult": "L",
+          "competitionName": "2025 International Friendly",
+          "opponent": {
+            "id": "209",
+            "uid": "s:600~t:209",
+            "displayName": "Ecuador",
+            "abbreviation": "ECU",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/team/_/id/209/ecuador",
+                "text": "Clubhouse"
+              },
+              {
+                "href": "https://www.espn.com/soccer/team/fixtures/_/id/209/ecuador",
+                "text": "Fixtures"
+              }
+            ],
+            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ecu.png",
+            "logos": [
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500/ecu.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "default"
+                ],
+                "lastUpdated": "2023-10-25T16:20Z"
+              },
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/ecu.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "dark"
+                ],
+                "lastUpdated": "2023-10-25T16:21Z"
+              }
+            ]
+          },
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/ecu.png",
+          "leagueName": "International Friendly",
+          "leagueAbbreviation": "Men's International Friendly"
+        },
+        {
+          "id": "401856601",
+          "links": [
+            {
+              "href": "https://www.espn.com/soccer/match/_/gameId/401856601/finland-new-zealand",
+              "text": "Summary"
+            }
+          ],
+          "atVs": "vs",
+          "gameDate": "2026-03-27T06:00Z",
+          "score": "2-0",
+          "homeTeamId": "2666",
+          "awayTeamId": "458",
+          "homeTeamScore": "0",
+          "awayTeamScore": "2",
+          "homeAggregateScore": "0",
+          "awayAggregateScore": "0",
+          "homeShootoutScore": "0",
+          "awayShootoutScore": "0",
+          "gameResult": "L",
+          "competitionName": "2026 International Friendly",
+          "opponent": {
+            "id": "458",
+            "uid": "s:600~t:458",
+            "displayName": "Finland",
+            "abbreviation": "FIN",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/team/_/id/458/finland",
+                "text": "Clubhouse"
+              },
+              {
+                "href": "https://www.espn.com/soccer/team/fixtures/_/id/458/finland",
+                "text": "Fixtures"
+              }
+            ],
+            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
+            "logos": [
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "default"
+                ],
+                "lastUpdated": "2023-10-25T16:19Z"
+              },
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/fin.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "dark"
+                ],
+                "lastUpdated": "2023-10-25T16:22Z"
+              }
+            ]
+          },
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
+          "leagueName": "International Friendly",
+          "leagueAbbreviation": "Men's International Friendly"
+        },
+        {
+          "id": "401856420",
+          "links": [
+            {
+              "href": "https://www.espn.com/soccer/match/_/gameId/401856420/chile-new-zealand",
+              "text": "Summary"
+            }
+          ],
+          "atVs": "vs",
+          "gameDate": "2026-03-30T06:00Z",
+          "score": "4-1",
+          "homeTeamId": "2666",
+          "awayTeamId": "207",
+          "homeTeamScore": "4",
+          "awayTeamScore": "1",
+          "homeAggregateScore": "0",
+          "awayAggregateScore": "0",
+          "homeShootoutScore": "0",
+          "awayShootoutScore": "0",
+          "gameResult": "W",
+          "competitionName": "2026 International Friendly",
+          "opponent": {
+            "id": "207",
+            "uid": "s:600~t:207",
+            "displayName": "Chile",
+            "abbreviation": "CHI",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/team/_/id/207/chile",
+                "text": "Clubhouse"
+              },
+              {
+                "href": "https://www.espn.com/soccer/team/fixtures/_/id/207/chile",
+                "text": "Fixtures"
+              }
+            ],
+            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
+            "logos": [
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "default"
+                ],
+                "lastUpdated": "2023-10-25T16:20Z"
+              },
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/chi.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "dark"
+                ],
+                "lastUpdated": "2023-10-25T16:21Z"
+              }
+            ]
+          },
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
+          "leagueName": "International Friendly",
+          "leagueAbbreviation": "Men's International Friendly"
+        },
+        {
+          "id": "401871830",
+          "links": [
+            {
+              "href": "https://www.espn.com/soccer/match/_/gameId/401871830/new-zealand-haiti",
+              "text": "Summary"
+            }
+          ],
+          "atVs": "@",
+          "gameDate": "2026-06-03T00:36Z",
+          "score": "4-0",
+          "homeTeamId": "2654",
+          "awayTeamId": "2666",
+          "homeTeamScore": "4",
+          "awayTeamScore": "0",
+          "homeAggregateScore": "0",
+          "awayAggregateScore": "0",
+          "homeShootoutScore": "0",
+          "awayShootoutScore": "0",
+          "gameResult": "L",
+          "competitionName": "2026 International Friendly",
+          "opponent": {
+            "id": "2654",
+            "uid": "s:600~t:2654",
+            "displayName": "Haiti",
+            "abbreviation": "HAI",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/team/_/id/2654/haiti",
+                "text": "Clubhouse"
+              },
+              {
+                "href": "https://www.espn.com/soccer/team/fixtures/_/id/2654/haiti",
+                "text": "Fixtures"
+              }
+            ],
+            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/hai.png",
+            "logos": [
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500/hai.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "default"
+                ],
+                "lastUpdated": "2018-06-05T12:06Z"
+              },
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/hai.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "dark"
+                ],
+                "lastUpdated": "2018-06-05T12:06Z"
+              }
+            ]
+          },
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/hai.png",
+          "leagueName": "International Friendly",
+          "leagueAbbreviation": "Men's International Friendly"
+        },
+        {
+          "id": "401860828",
+          "links": [
+            {
+              "href": "https://www.espn.com/soccer/match/_/gameId/401860828/new-zealand-england",
+              "text": "Summary"
+            }
+          ],
+          "atVs": "@",
+          "gameDate": "2026-06-06T20:00Z",
+          "score": "1-0",
+          "homeTeamId": "448",
+          "awayTeamId": "2666",
+          "homeTeamScore": "1",
+          "awayTeamScore": "0",
+          "homeAggregateScore": "0",
+          "awayAggregateScore": "0",
+          "homeShootoutScore": "0",
+          "awayShootoutScore": "0",
+          "gameResult": "L",
+          "competitionName": "2026 International Friendly",
+          "opponent": {
+            "id": "448",
+            "uid": "s:600~t:448",
+            "displayName": "England",
+            "abbreviation": "ENG",
+            "links": [
+              {
+                "href": "https://www.espn.com/soccer/team/_/id/448/england",
+                "text": "Clubhouse"
+              },
+              {
+                "href": "https://www.espn.com/soccer/team/fixtures/_/id/448/england",
+                "text": "Fixtures"
+              }
+            ],
+            "logo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+            "logos": [
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "default"
+                ],
+                "lastUpdated": "2023-10-25T16:19Z"
+              },
+              {
+                "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/eng.png",
+                "width": 500,
+                "height": 500,
+                "alt": "",
+                "rel": [
+                  "full",
+                  "dark"
+                ],
+                "lastUpdated": "2023-10-25T16:22Z"
+              }
+            ]
+          },
+          "opponentLogo": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+          "leagueName": "International Friendly",
+          "leagueAbbreviation": "Men's International Friendly"
+        }
+      ]
+    }
+  ],
+  "headToHeadGames": [
+    {
+      "team": {
+        "id": "469",
+        "uid": "s:600~t:469",
+        "displayName": "Iran",
+        "abbreviation": "IRN",
+        "links": [
+          {
+            "href": "https://www.espn.com/soccer/team/_/id/469/iran",
+            "text": "Clubhouse"
+          },
+          {
+            "href": "https://www.espn.com/soccer/team/fixtures/_/id/469/iran",
+            "text": "Fixtures"
+          }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/countries/500/irn.png",
+        "logos": [
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/countries/500/irn.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "default"
+            ],
+            "lastUpdated": "2018-06-05T12:06Z"
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/irn.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "dark"
+            ],
+            "lastUpdated": "2018-06-05T12:06Z"
+          }
+        ]
+      },
+      "events": []
+    }
+  ],
+  "broadcasts": [
+    {
+      "type": {
+        "id": "1",
+        "shortName": "TV",
+        "longName": "Television",
+        "slug": "television"
+      },
+      "market": {
+        "id": "1",
+        "type": "National"
+      },
+      "media": {
+        "callLetters": "FS1",
+        "name": "Fox Sports 1",
+        "shortName": "FS1"
+      },
+      "lang": "en",
+      "region": "us",
+      "isNational": true
+    },
+    {
+      "type": {
+        "id": "1",
+        "shortName": "TV",
+        "longName": "Television",
+        "slug": "television"
+      },
+      "market": {},
+      "media": {
+        "callLetters": "Tele",
+        "name": "Telemundo",
+        "shortName": "Tele"
+      },
+      "lang": "en",
+      "region": "us",
+      "isNational": false
+    },
+    {
+      "type": {
+        "id": "4",
+        "shortName": "STREAMING",
+        "longName": "Streaming",
+        "slug": "streaming"
+      },
+      "market": {},
+      "media": {
+        "callLetters": "Peacock",
+        "name": "Peacock",
+        "shortName": "Peacock"
+      },
+      "lang": "en",
+      "region": "us",
+      "isNational": false
+    }
+  ],
+  "pickcenter": [
+    {
+      "provider": {
+        "id": "100",
+        "name": "DraftKings",
+        "priority": 1,
+        "logos": [
+          {
+            "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
+            "rel": [
+              "light"
+            ]
+          },
+          {
+            "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
+            "rel": [
+              "dark"
+            ]
+          }
+        ]
+      },
+      "details": "IRN -0.5",
+      "overUnder": 2.5,
+      "spread": -0.5,
+      "overOdds": 140.0,
+      "underOdds": -170.0,
+      "awayTeamOdds": {
+        "favorite": false,
+        "underdog": true,
+        "moneyLine": 400,
+        "spreadOdds": 105.0,
+        "team": {
+          "id": "2666",
+          "uid": "s:600~t:2666",
+          "location": "New Zealand",
+          "name": "New Zealand",
+          "abbreviation": "NZL",
+          "displayName": "New Zealand",
+          "shortDisplayName": "New Zealand",
+          "color": "000000",
+          "isActive": true,
+          "links": [
+            {
+              "language": "en-US",
+              "rel": [
+                "clubhouse",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/_/id/2666/new-zealand",
+              "text": "Clubhouse",
+              "shortText": "Clubhouse",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "stats",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/stats/_/id/2666/new-zealand",
+              "text": "Stats",
+              "shortText": "Stats",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "stats",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:2666&section=stats",
+              "text": "Stats",
+              "shortText": "Stats",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "schedule",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/fixtures/_/id/2666/new-zealand",
+              "text": "Fixtures",
+              "shortText": "Fixtures",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "schedule",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:2666&section=scores",
+              "text": "Fixtures",
+              "shortText": "Fixtures",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "results",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/results/_/id/2666/new-zealand",
+              "text": "Results",
+              "shortText": "Results",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "results",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:2666&section=scores",
+              "text": "Results",
+              "shortText": "Results",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "standings",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/standings/_/league/fifa.world",
+              "text": "Standings",
+              "shortText": "Standings",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "standings",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:2666&section=standings",
+              "text": "Standings",
+              "shortText": "Standings",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "squad",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/squad/_/id/2666/new-zealand",
+              "text": "Squad",
+              "shortText": "Squad",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "squad",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:2666&section=squad",
+              "text": "Squad",
+              "shortText": "Squad",
+              "isExternal": false,
+              "isPremium": false
+            }
+          ]
+        },
+        "favoriteAtOpen": false
+      },
+      "homeTeamOdds": {
+        "favorite": true,
+        "underdog": false,
+        "moneyLine": -125,
+        "spreadOdds": -135.0,
+        "team": {
+          "id": "469",
+          "uid": "s:600~t:469",
+          "location": "Iran",
+          "name": "Iran",
+          "abbreviation": "IRN",
+          "displayName": "Iran",
+          "shortDisplayName": "Iran",
+          "color": "FFFFFF",
+          "isActive": true,
+          "links": [
+            {
+              "language": "en-US",
+              "rel": [
+                "clubhouse",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/_/id/469/iran",
+              "text": "Clubhouse",
+              "shortText": "Clubhouse",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "stats",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/stats/_/id/469/iran",
+              "text": "Stats",
+              "shortText": "Stats",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "stats",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:469&section=stats",
+              "text": "Stats",
+              "shortText": "Stats",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "schedule",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/fixtures/_/id/469/iran",
+              "text": "Fixtures",
+              "shortText": "Fixtures",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "schedule",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:469&section=scores",
+              "text": "Fixtures",
+              "shortText": "Fixtures",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "results",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/results/_/id/469/iran",
+              "text": "Results",
+              "shortText": "Results",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "results",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:469&section=scores",
+              "text": "Results",
+              "shortText": "Results",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "standings",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/standings/_/league/fifa.world",
+              "text": "Standings",
+              "shortText": "Standings",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "standings",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:469&section=standings",
+              "text": "Standings",
+              "shortText": "Standings",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "squad",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/squad/_/id/469/iran",
+              "text": "Squad",
+              "shortText": "Squad",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "squad",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:469&section=squad",
+              "text": "Squad",
+              "shortText": "Squad",
+              "isExternal": false,
+              "isPremium": false
+            }
+          ]
+        },
+        "favoriteAtOpen": true
+      },
+      "drawOdds": {
+        "moneyLine": 250.0
+      },
+      "links": [
+        {
+          "language": "en-US",
+          "rel": [
+            "home",
+            "desktop",
+            "bets",
+            "draftkings"
+          ],
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0ML82506001_1",
+          "text": "Home Bet",
+          "shortText": "Home Bet",
+          "isExternal": true,
+          "isPremium": false,
+          "tracking": {
+            "campaign": "betting-integrations",
+            "tags": {
+              "league": "fifa.world",
+              "sport": "soccer",
+              "gameId": 760427,
+              "betSide": "home",
+              "betType": "straight"
+            }
+          }
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "away",
+            "desktop",
+            "bets",
+            "draftkings"
+          ],
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0ML82506001_3",
+          "text": "Away Bet",
+          "shortText": "Away Bet",
+          "isExternal": true,
+          "isPremium": false,
+          "tracking": {
+            "campaign": "betting-integrations",
+            "tags": {
+              "league": "fifa.world",
+              "sport": "soccer",
+              "gameId": 760427,
+              "betSide": "away",
+              "betType": "straight"
+            }
+          }
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "draw",
+            "desktop",
+            "bets",
+            "draftkings"
+          ],
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0ML82506001_2",
+          "text": "Draw Bet",
+          "shortText": "Draw Bet",
+          "isExternal": true,
+          "isPremium": false,
+          "tracking": {
+            "campaign": "betting-integrations",
+            "tags": {
+              "league": "fifa.world",
+              "sport": "soccer",
+              "gameId": 760427,
+              "betSide": "draw",
+              "betType": "straight"
+            }
+          }
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "homeSpread",
+            "desktop",
+            "bets"
+          ],
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0HC82518930N50_1",
+          "text": "Home Point Spread",
+          "shortText": "Home Point Spread",
+          "isExternal": true,
+          "isPremium": false,
+          "tracking": {
+            "campaign": "betting-integrations",
+            "tags": {
+              "league": "fifa.world",
+              "sport": "soccer",
+              "gameId": 760427,
+              "betSide": "none",
+              "betType": "straight",
+              "betDetails": "Spread:IRN-0.5"
+            }
+          }
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "awaySpread",
+            "desktop",
+            "bets"
+          ],
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0HC82518930P50_3",
+          "text": "Away Point Spread",
+          "shortText": "Away Point Spread",
+          "isExternal": true,
+          "isPremium": false,
+          "tracking": {
+            "campaign": "betting-integrations",
+            "tags": {
+              "league": "fifa.world",
+              "sport": "soccer",
+              "gameId": 760427,
+              "betSide": "none",
+              "betType": "straight",
+              "betDetails": "Spread:NZL+0.5"
+            }
+          }
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "over",
+            "desktop",
+            "bets"
+          ],
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0OU82518877O250_1",
+          "text": "Over Odds",
+          "shortText": "Over Odds",
+          "isExternal": true,
+          "isPremium": false,
+          "tracking": {
+            "campaign": "betting-integrations",
+            "tags": {
+              "league": "fifa.world",
+              "sport": "soccer",
+              "gameId": 760427,
+              "betSide": "over",
+              "betType": "straight",
+              "betDetails": "Over:2.5"
+            }
+          }
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "under",
+            "desktop",
+            "bets"
+          ],
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0OU82518877U250_3",
+          "text": "Under Odds",
+          "shortText": "Under Odds",
+          "isExternal": true,
+          "isPremium": false,
+          "tracking": {
+            "campaign": "betting-integrations",
+            "tags": {
+              "league": "fifa.world",
+              "sport": "soccer",
+              "gameId": 760427,
+              "betSide": "under",
+              "betType": "straight",
+              "betDetails": "Under:2.5"
+            }
+          }
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "game",
+            "desktop",
+            "bets"
+          ],
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785",
+          "text": "Game",
+          "shortText": "Game",
+          "isExternal": true,
+          "isPremium": false
+        }
+      ],
+      "moneyline": {
+        "displayName": "Moneyline",
+        "shortDisplayName": "ML",
+        "home": {
+          "close": {
+            "odds": "-125",
+            "link": {
+              "language": "en-US",
+              "rel": [
+                "home",
+                "desktop",
+                "bets",
+                "draftkings"
+              ],
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0ML82506001_1",
+              "text": "Home Bet",
+              "shortText": "Home Bet",
+              "isExternal": true,
+              "isPremium": false,
+              "tracking": {
+                "campaign": "betting-integrations",
+                "tags": {
+                  "league": "fifa.world",
+                  "sport": "soccer",
+                  "gameId": 760427,
+                  "betSide": "home",
+                  "betType": "straight"
+                }
+              }
+            }
+          },
+          "open": {
+            "odds": "-155"
+          }
+        },
+        "away": {
+          "close": {
+            "odds": "+400",
+            "link": {
+              "language": "en-US",
+              "rel": [
+                "away",
+                "desktop",
+                "bets",
+                "draftkings"
+              ],
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0ML82506001_3",
+              "text": "Away Bet",
+              "shortText": "Away Bet",
+              "isExternal": true,
+              "isPremium": false,
+              "tracking": {
+                "campaign": "betting-integrations",
+                "tags": {
+                  "league": "fifa.world",
+                  "sport": "soccer",
+                  "gameId": 760427,
+                  "betSide": "away",
+                  "betType": "straight"
+                }
+              }
+            }
+          },
+          "open": {
+            "odds": "+350"
+          }
+        },
+        "draw": {
+          "close": {
+            "odds": "+250",
+            "link": {
+              "language": "en-US",
+              "rel": [
+                "draw",
+                "desktop",
+                "bets",
+                "draftkings"
+              ],
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0ML82506001_2",
+              "text": "Draw Bet",
+              "shortText": "Draw Bet",
+              "isExternal": true,
+              "isPremium": false,
+              "tracking": {
+                "campaign": "betting-integrations",
+                "tags": {
+                  "league": "fifa.world",
+                  "sport": "soccer",
+                  "gameId": 760427,
+                  "betSide": "draw",
+                  "betType": "straight"
+                }
+              }
+            }
+          },
+          "open": {
+            "odds": "+260"
+          }
+        }
+      },
+      "pointSpread": {
+        "displayName": "Spread",
+        "shortDisplayName": "Spread",
+        "home": {
+          "close": {
+            "line": "-0.5",
+            "odds": "-135",
+            "link": {
+              "language": "en-US",
+              "rel": [
+                "homeSpread",
+                "desktop",
+                "bets"
+              ],
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0HC82518930N50_1",
+              "text": "Home Point Spread",
+              "shortText": "Home Point Spread",
+              "isExternal": true,
+              "isPremium": false,
+              "tracking": {
+                "campaign": "betting-integrations",
+                "tags": {
+                  "league": "fifa.world",
+                  "sport": "soccer",
+                  "gameId": 760427,
+                  "betSide": "none",
+                  "betType": "straight",
+                  "betDetails": "Spread:IRN-0.5"
+                }
+              }
+            }
+          },
+          "open": {
+            "line": "-0.5",
+            "odds": "-165"
+          }
+        },
+        "away": {
+          "close": {
+            "line": "+0.5",
+            "odds": "+105",
+            "link": {
+              "language": "en-US",
+              "rel": [
+                "awaySpread",
+                "desktop",
+                "bets"
+              ],
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0HC82518930P50_3",
+              "text": "Away Point Spread",
+              "shortText": "Away Point Spread",
+              "isExternal": true,
+              "isPremium": false,
+              "tracking": {
+                "campaign": "betting-integrations",
+                "tags": {
+                  "league": "fifa.world",
+                  "sport": "soccer",
+                  "gameId": 760427,
+                  "betSide": "none",
+                  "betType": "straight",
+                  "betDetails": "Spread:NZL+0.5"
+                }
+              }
+            }
+          },
+          "open": {
+            "line": "+0.5",
+            "odds": "+105"
+          }
+        }
+      },
+      "total": {
+        "displayName": "Total",
+        "shortDisplayName": "Total",
+        "over": {
+          "close": {
+            "line": "o2.5",
+            "odds": "+140",
+            "link": {
+              "language": "en-US",
+              "rel": [
+                "over",
+                "desktop",
+                "bets"
+              ],
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0OU82518877O250_1",
+              "text": "Over Odds",
+              "shortText": "Over Odds",
+              "isExternal": true,
+              "isPremium": false,
+              "tracking": {
+                "campaign": "betting-integrations",
+                "tags": {
+                  "league": "fifa.world",
+                  "sport": "soccer",
+                  "gameId": 760427,
+                  "betSide": "over",
+                  "betType": "straight",
+                  "betDetails": "Over:2.5"
+                }
+              }
+            }
+          },
+          "open": {
+            "line": "o2.5",
+            "odds": "-105"
+          }
+        },
+        "under": {
+          "close": {
+            "line": "u2.5",
+            "odds": "-170",
+            "link": {
+              "language": "en-US",
+              "rel": [
+                "under",
+                "desktop",
+                "bets"
+              ],
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0OU82518877U250_3",
+              "text": "Under Odds",
+              "shortText": "Under Odds",
+              "isExternal": true,
+              "isPremium": false,
+              "tracking": {
+                "campaign": "betting-integrations",
+                "tags": {
+                  "league": "fifa.world",
+                  "sport": "soccer",
+                  "gameId": 760427,
+                  "betSide": "under",
+                  "betType": "straight",
+                  "betDetails": "Under:2.5"
+                }
+              }
+            }
+          },
+          "open": {
+            "line": "u2.5",
+            "odds": "-130"
+          }
+        }
+      },
+      "link": {
+        "language": "en-US",
+        "rel": [
+          "odds",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/soccer/odds/_/gameId/760427",
+        "text": "See More Odds and Props",
+        "shortText": "Odds",
+        "isExternal": false,
+        "isPremium": false
+      },
+      "header": {
+        "logo": {
+          "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
+          "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
+          "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
+          "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
+        },
+        "text": "Game Odds"
+      },
+      "footer": {
+        "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
+      }
+    }
+  ],
+  "odds": [
+    {
+      "provider": {
+        "id": "100",
+        "name": "DraftKings",
+        "priority": 1,
+        "logos": [
+          {
+            "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
+            "rel": [
+              "light"
+            ]
+          },
+          {
+            "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
+            "rel": [
+              "dark"
+            ]
+          }
+        ]
+      },
+      "details": "IRN -0.5",
+      "overUnder": 2.5,
+      "spread": -0.5,
+      "overOdds": 140.0,
+      "underOdds": -170.0,
+      "awayTeamOdds": {
+        "favorite": false,
+        "underdog": true,
+        "moneyLine": 400,
+        "spreadOdds": 105.0,
+        "team": {
+          "id": "2666",
+          "uid": "s:600~t:2666",
+          "location": "New Zealand",
+          "name": "New Zealand",
+          "abbreviation": "NZL",
+          "displayName": "New Zealand",
+          "shortDisplayName": "New Zealand",
+          "color": "000000",
+          "isActive": true,
+          "links": [
+            {
+              "language": "en-US",
+              "rel": [
+                "clubhouse",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/_/id/2666/new-zealand",
+              "text": "Clubhouse",
+              "shortText": "Clubhouse",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "stats",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/stats/_/id/2666/new-zealand",
+              "text": "Stats",
+              "shortText": "Stats",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "stats",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:2666&section=stats",
+              "text": "Stats",
+              "shortText": "Stats",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "schedule",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/fixtures/_/id/2666/new-zealand",
+              "text": "Fixtures",
+              "shortText": "Fixtures",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "schedule",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:2666&section=scores",
+              "text": "Fixtures",
+              "shortText": "Fixtures",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "results",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/results/_/id/2666/new-zealand",
+              "text": "Results",
+              "shortText": "Results",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "results",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:2666&section=scores",
+              "text": "Results",
+              "shortText": "Results",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "standings",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/standings/_/league/fifa.world",
+              "text": "Standings",
+              "shortText": "Standings",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "standings",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:2666&section=standings",
+              "text": "Standings",
+              "shortText": "Standings",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "squad",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/squad/_/id/2666/new-zealand",
+              "text": "Squad",
+              "shortText": "Squad",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "squad",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:2666&section=squad",
+              "text": "Squad",
+              "shortText": "Squad",
+              "isExternal": false,
+              "isPremium": false
+            }
+          ]
+        },
+        "favoriteAtOpen": false
+      },
+      "homeTeamOdds": {
+        "favorite": true,
+        "underdog": false,
+        "moneyLine": -125,
+        "spreadOdds": -135.0,
+        "team": {
+          "id": "469",
+          "uid": "s:600~t:469",
+          "location": "Iran",
+          "name": "Iran",
+          "abbreviation": "IRN",
+          "displayName": "Iran",
+          "shortDisplayName": "Iran",
+          "color": "FFFFFF",
+          "isActive": true,
+          "links": [
+            {
+              "language": "en-US",
+              "rel": [
+                "clubhouse",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/_/id/469/iran",
+              "text": "Clubhouse",
+              "shortText": "Clubhouse",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "stats",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/stats/_/id/469/iran",
+              "text": "Stats",
+              "shortText": "Stats",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "stats",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:469&section=stats",
+              "text": "Stats",
+              "shortText": "Stats",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "schedule",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/fixtures/_/id/469/iran",
+              "text": "Fixtures",
+              "shortText": "Fixtures",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "schedule",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:469&section=scores",
+              "text": "Fixtures",
+              "shortText": "Fixtures",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "results",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/results/_/id/469/iran",
+              "text": "Results",
+              "shortText": "Results",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "results",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:469&section=scores",
+              "text": "Results",
+              "shortText": "Results",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "standings",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/standings/_/league/fifa.world",
+              "text": "Standings",
+              "shortText": "Standings",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "standings",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:469&section=standings",
+              "text": "Standings",
+              "shortText": "Standings",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "squad",
+                "desktop",
+                "team"
+              ],
+              "href": "https://www.espn.com/soccer/team/squad/_/id/469/iran",
+              "text": "Squad",
+              "shortText": "Squad",
+              "isExternal": false,
+              "isPremium": false
+            },
+            {
+              "language": "en-US",
+              "rel": [
+                "squad",
+                "sportscenter",
+                "app",
+                "team"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:469&section=squad",
+              "text": "Squad",
+              "shortText": "Squad",
+              "isExternal": false,
+              "isPremium": false
+            }
+          ]
+        },
+        "favoriteAtOpen": true
+      },
+      "drawOdds": {
+        "moneyLine": 250.0
+      },
+      "links": [
+        {
+          "language": "en-US",
+          "rel": [
+            "home",
+            "desktop",
+            "bets",
+            "draftkings"
+          ],
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0ML82506001_1",
+          "text": "Home Bet",
+          "shortText": "Home Bet",
+          "isExternal": true,
+          "isPremium": false,
+          "tracking": {
+            "campaign": "betting-integrations",
+            "tags": {
+              "league": "fifa.world",
+              "sport": "soccer",
+              "gameId": 760427,
+              "betSide": "home",
+              "betType": "straight"
+            }
+          }
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "away",
+            "desktop",
+            "bets",
+            "draftkings"
+          ],
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0ML82506001_3",
+          "text": "Away Bet",
+          "shortText": "Away Bet",
+          "isExternal": true,
+          "isPremium": false,
+          "tracking": {
+            "campaign": "betting-integrations",
+            "tags": {
+              "league": "fifa.world",
+              "sport": "soccer",
+              "gameId": 760427,
+              "betSide": "away",
+              "betType": "straight"
+            }
+          }
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "draw",
+            "desktop",
+            "bets",
+            "draftkings"
+          ],
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0ML82506001_2",
+          "text": "Draw Bet",
+          "shortText": "Draw Bet",
+          "isExternal": true,
+          "isPremium": false,
+          "tracking": {
+            "campaign": "betting-integrations",
+            "tags": {
+              "league": "fifa.world",
+              "sport": "soccer",
+              "gameId": 760427,
+              "betSide": "draw",
+              "betType": "straight"
+            }
+          }
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "homeSpread",
+            "desktop",
+            "bets"
+          ],
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0HC82518930N50_1",
+          "text": "Home Point Spread",
+          "shortText": "Home Point Spread",
+          "isExternal": true,
+          "isPremium": false,
+          "tracking": {
+            "campaign": "betting-integrations",
+            "tags": {
+              "league": "fifa.world",
+              "sport": "soccer",
+              "gameId": 760427,
+              "betSide": "none",
+              "betType": "straight",
+              "betDetails": "Spread:IRN-0.5"
+            }
+          }
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "awaySpread",
+            "desktop",
+            "bets"
+          ],
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0HC82518930P50_3",
+          "text": "Away Point Spread",
+          "shortText": "Away Point Spread",
+          "isExternal": true,
+          "isPremium": false,
+          "tracking": {
+            "campaign": "betting-integrations",
+            "tags": {
+              "league": "fifa.world",
+              "sport": "soccer",
+              "gameId": 760427,
+              "betSide": "none",
+              "betType": "straight",
+              "betDetails": "Spread:NZL+0.5"
+            }
+          }
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "over",
+            "desktop",
+            "bets"
+          ],
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0OU82518877O250_1",
+          "text": "Over Odds",
+          "shortText": "Over Odds",
+          "isExternal": true,
+          "isPremium": false,
+          "tracking": {
+            "campaign": "betting-integrations",
+            "tags": {
+              "league": "fifa.world",
+              "sport": "soccer",
+              "gameId": 760427,
+              "betSide": "over",
+              "betType": "straight",
+              "betDetails": "Over:2.5"
+            }
+          }
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "under",
+            "desktop",
+            "bets"
+          ],
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0OU82518877U250_3",
+          "text": "Under Odds",
+          "shortText": "Under Odds",
+          "isExternal": true,
+          "isPremium": false,
+          "tracking": {
+            "campaign": "betting-integrations",
+            "tags": {
+              "league": "fifa.world",
+              "sport": "soccer",
+              "gameId": 760427,
+              "betSide": "under",
+              "betType": "straight",
+              "betDetails": "Under:2.5"
+            }
+          }
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "game",
+            "desktop",
+            "bets"
+          ],
+          "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785",
+          "text": "Game",
+          "shortText": "Game",
+          "isExternal": true,
+          "isPremium": false
+        }
+      ],
+      "moneyline": {
+        "displayName": "Moneyline",
+        "shortDisplayName": "ML",
+        "home": {
+          "close": {
+            "odds": "-125",
+            "link": {
+              "language": "en-US",
+              "rel": [
+                "home",
+                "desktop",
+                "bets",
+                "draftkings"
+              ],
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0ML82506001_1",
+              "text": "Home Bet",
+              "shortText": "Home Bet",
+              "isExternal": true,
+              "isPremium": false,
+              "tracking": {
+                "campaign": "betting-integrations",
+                "tags": {
+                  "league": "fifa.world",
+                  "sport": "soccer",
+                  "gameId": 760427,
+                  "betSide": "home",
+                  "betType": "straight"
+                }
+              }
+            }
+          },
+          "open": {
+            "odds": "-155"
+          }
+        },
+        "away": {
+          "close": {
+            "odds": "+400",
+            "link": {
+              "language": "en-US",
+              "rel": [
+                "away",
+                "desktop",
+                "bets",
+                "draftkings"
+              ],
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0ML82506001_3",
+              "text": "Away Bet",
+              "shortText": "Away Bet",
+              "isExternal": true,
+              "isPremium": false,
+              "tracking": {
+                "campaign": "betting-integrations",
+                "tags": {
+                  "league": "fifa.world",
+                  "sport": "soccer",
+                  "gameId": 760427,
+                  "betSide": "away",
+                  "betType": "straight"
+                }
+              }
+            }
+          },
+          "open": {
+            "odds": "+350"
+          }
+        },
+        "draw": {
+          "close": {
+            "odds": "+250",
+            "link": {
+              "language": "en-US",
+              "rel": [
+                "draw",
+                "desktop",
+                "bets",
+                "draftkings"
+              ],
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0ML82506001_2",
+              "text": "Draw Bet",
+              "shortText": "Draw Bet",
+              "isExternal": true,
+              "isPremium": false,
+              "tracking": {
+                "campaign": "betting-integrations",
+                "tags": {
+                  "league": "fifa.world",
+                  "sport": "soccer",
+                  "gameId": 760427,
+                  "betSide": "draw",
+                  "betType": "straight"
+                }
+              }
+            }
+          },
+          "open": {
+            "odds": "+260"
+          }
+        }
+      },
+      "pointSpread": {
+        "displayName": "Spread",
+        "shortDisplayName": "Spread",
+        "home": {
+          "close": {
+            "line": "-0.5",
+            "odds": "-135",
+            "link": {
+              "language": "en-US",
+              "rel": [
+                "homeSpread",
+                "desktop",
+                "bets"
+              ],
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0HC82518930N50_1",
+              "text": "Home Point Spread",
+              "shortText": "Home Point Spread",
+              "isExternal": true,
+              "isPremium": false,
+              "tracking": {
+                "campaign": "betting-integrations",
+                "tags": {
+                  "league": "fifa.world",
+                  "sport": "soccer",
+                  "gameId": 760427,
+                  "betSide": "none",
+                  "betType": "straight",
+                  "betDetails": "Spread:IRN-0.5"
+                }
+              }
+            }
+          },
+          "open": {
+            "line": "-0.5",
+            "odds": "-165"
+          }
+        },
+        "away": {
+          "close": {
+            "line": "+0.5",
+            "odds": "+105",
+            "link": {
+              "language": "en-US",
+              "rel": [
+                "awaySpread",
+                "desktop",
+                "bets"
+              ],
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0HC82518930P50_3",
+              "text": "Away Point Spread",
+              "shortText": "Away Point Spread",
+              "isExternal": true,
+              "isPremium": false,
+              "tracking": {
+                "campaign": "betting-integrations",
+                "tags": {
+                  "league": "fifa.world",
+                  "sport": "soccer",
+                  "gameId": 760427,
+                  "betSide": "none",
+                  "betType": "straight",
+                  "betDetails": "Spread:NZL+0.5"
+                }
+              }
+            }
+          },
+          "open": {
+            "line": "+0.5",
+            "odds": "+105"
+          }
+        }
+      },
+      "total": {
+        "displayName": "Total",
+        "shortDisplayName": "Total",
+        "over": {
+          "close": {
+            "line": "o2.5",
+            "odds": "+140",
+            "link": {
+              "language": "en-US",
+              "rel": [
+                "over",
+                "desktop",
+                "bets"
+              ],
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0OU82518877O250_1",
+              "text": "Over Odds",
+              "shortText": "Over Odds",
+              "isExternal": true,
+              "isPremium": false,
+              "tracking": {
+                "campaign": "betting-integrations",
+                "tags": {
+                  "league": "fifa.world",
+                  "sport": "soccer",
+                  "gameId": 760427,
+                  "betSide": "over",
+                  "betType": "straight",
+                  "betDetails": "Over:2.5"
+                }
+              }
+            }
+          },
+          "open": {
+            "line": "o2.5",
+            "odds": "-105"
+          }
+        },
+        "under": {
+          "close": {
+            "line": "u2.5",
+            "odds": "-170",
+            "link": {
+              "language": "en-US",
+              "rel": [
+                "under",
+                "desktop",
+                "bets"
+              ],
+              "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F33260785%3Foutcomes%3D0OU82518877U250_3",
+              "text": "Under Odds",
+              "shortText": "Under Odds",
+              "isExternal": true,
+              "isPremium": false,
+              "tracking": {
+                "campaign": "betting-integrations",
+                "tags": {
+                  "league": "fifa.world",
+                  "sport": "soccer",
+                  "gameId": 760427,
+                  "betSide": "under",
+                  "betType": "straight",
+                  "betDetails": "Under:2.5"
+                }
+              }
+            }
+          },
+          "open": {
+            "line": "u2.5",
+            "odds": "-130"
+          }
+        }
+      },
+      "link": {
+        "language": "en-US",
+        "rel": [
+          "odds",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/soccer/odds/_/gameId/760427",
+        "text": "See More Odds and Props",
+        "shortText": "Odds",
+        "isExternal": false,
+        "isPremium": false
+      },
+      "header": {
+        "logo": {
+          "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
+          "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
+          "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
+          "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
+        },
+        "text": "Game Odds"
+      },
+      "footer": {
+        "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
+      }
+    }
+  ],
+  "hasOdds": false,
+  "news": {
+    "header": "FIFA World Cup News",
+    "link": {
+      "language": "en",
+      "rel": [
+        "index",
+        "desktop",
+        "league"
+      ],
+      "href": "https://www.espn.com/football/worldcup/",
+      "text": "All FIFA World Cup News",
+      "shortText": "All News",
+      "isExternal": false,
+      "isPremium": false
+    },
+    "articles": [
+      {
+        "id": 49072037,
+        "nowId": "1-49072037",
+        "contentKey": "49072037-1-293-1",
+        "dataSourceIdentifier": "ea0df1b442db9",
+        "type": "Media",
+        "headline": "When animal World Cup predictions go wrong",
+        "description": "When animal World Cup predictions go wrong",
+        "lastModified": "2026-06-15T14:38:57Z",
+        "published": "2026-06-15T14:38:57Z",
+        "images": [
+          {
+            "name": "When animal World Cup predictions go wrong",
+            "caption": "When animal World Cup predictions go wrong",
+            "alt": "",
+            "height": 324,
+            "width": 576,
+            "url": "https://a.espncdn.com/media/motion/2026/0615/dm_260615_COM_SOC_Misc_When_animal_World_Cup_predictions_go_wrong_20260615_GLOBAL_FIFA_WORLD_CUP/dm_260615_COM_SOC_Misc_When_animal_World_Cup_predictions_go_wrong_20260615_GLOBAL_FIFA_WORLD_CUP.jpg"
+          }
+        ],
+        "categories": [
+          {
+            "id": 81497,
+            "type": "league",
+            "uid": "s:600",
+            "guid": "119cfa41-71d4-39bf-a790-6273a52b0259",
+            "description": "Soccer",
+            "sportId": 600,
+            "leagueId": 600,
+            "league": {
+              "id": 600,
+              "description": "Soccer",
+              "links": {
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/"
+                  }
+                },
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 33303,
+            "type": "league",
+            "uid": "s:600~l:606",
+            "guid": "34f478c4-cf9a-35da-abd5-33db021e09d2",
+            "description": "FIFA World Cup",
+            "sportId": 600,
+            "leagueId": 4,
+            "league": {
+              "id": 606,
+              "description": "FIFA World Cup",
+              "abbreviation": "FIFA World Cup",
+              "links": {
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/worldcup/"
+                  }
+                },
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/worldcup/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "guid",
+            "guid": "119cfa41-71d4-39bf-a790-6273a52b0259"
+          },
+          {
+            "type": "guid",
+            "guid": "34f478c4-cf9a-35da-abd5-33db021e09d2"
+          }
+        ],
+        "premium": false,
+        "links": {
+          "web": {
+            "href": "https://www.espn.com/video/clip/_/id/49072037/when-animal-world-cup-predictions-go-wrong",
+            "self": {
+              "href": "https://www.espn.com/video/clip/_/id/49072037/when-animal-world-cup-predictions-go-wrong",
+              "dsi": {
+                "href": "https://www.espn.com/video/clip?id=ea0df1b442db9"
+              }
+            }
+          },
+          "api": {
+            "self": {
+              "href": "https://content.core.api.espn.com/v1/video/clips/49072037"
+            },
+            "artwork": {
+              "href": "https://artwork.api.espn.com/artwork/collections/media/29f90a34-71da-425b-a61e-ce4f809a065a"
+            }
+          },
+          "sportscenter": {
+            "href": "sportscenter://x-callback-url/showVideo?videoID=49072037&videoDSI=ea0df1b442db9"
+          }
+        }
+      },
+      {
+        "id": 49071612,
+        "nowId": "1-49071612",
+        "contentKey": "49071612-1-5-1",
+        "dataSourceIdentifier": "4f4a1633451bc",
+        "type": "HeadlineNews",
+        "headline": "Virgil van Dijk criticises World Cup hydration breaks",
+        "description": "Virgil van Dijk has criticised the introduction of hydration breaks at this summer's World Cup.",
+        "lastModified": "2026-06-15T14:13:58Z",
+        "published": "2026-06-15T14:13:58Z",
+        "images": [
+          {
+            "dataSourceIdentifier": "c233987e5b8af",
+            "id": 49071647,
+            "type": "header",
+            "name": "Virgil van Dijk [1296x729]",
+            "alt": "Virgil van Dijk looks on.",
+            "credit": "(Photo by Omar Vega/Getty Images)",
+            "height": 729,
+            "width": 1296,
+            "url": "https://a.espncdn.com/photo/2026/0615/r1673537_1296x729_16-9.jpg"
+          },
+          {
+            "type": "Media",
+            "name": "Will Japan go further than the Netherlands at the World Cup?",
+            "caption": "Will Japan go further than the Netherlands at the World Cup?",
+            "height": 324,
+            "width": 576,
+            "url": "https://a.espncdn.com/media/motion/2026/0614/dm_260614_COM_SOC_Analysis_Will_Japan_go_further_than_the_Netherlands_at_the_World_Cup_20260614_GLOBAL_FI/dm_260614_COM_SOC_Analysis_Will_Japan_go_further_than_the_Netherlands_at_the_World_Cup_20260614_GLOBAL_FI.jpg"
+          }
+        ],
+        "categories": [
+          {
+            "id": 81497,
+            "type": "league",
+            "uid": "s:600",
+            "guid": "119cfa41-71d4-39bf-a790-6273a52b0259",
+            "description": "Soccer",
+            "sportId": 600,
+            "leagueId": 600,
+            "league": {
+              "id": 600,
+              "description": "Soccer",
+              "links": {
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/"
+                  }
+                },
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 409224,
+            "type": "topic",
+            "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+            "description": "news",
+            "sportId": 0,
+            "topicId": 781
+          },
+          {
+            "id": 256274,
+            "type": "athlete",
+            "uid": "s:600~a:157892",
+            "guid": "c350cf83-87c2-aedd-b25b-7e9f3f3fa4dd",
+            "description": "Virgil van Dijk",
+            "sportId": 600,
+            "athleteId": 157892,
+            "athlete": {
+              "id": 157892,
+              "description": "Virgil van Dijk",
+              "links": {
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/soccer/player/_/id/157892/virgil-van-dijk"
+                  }
+                },
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/soccer/player/_/id/157892/virgil-van-dijk"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 72577,
+            "type": "team",
+            "uid": "s:600~t:449",
+            "guid": "6236b2ae-6d80-4bff-5c4f-3573ac94bec8",
+            "description": "Netherlands",
+            "sportId": 600,
+            "teamId": 449,
+            "team": {
+              "id": 449,
+              "description": "Netherlands",
+              "links": {
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/soccer/team/_/id/449/netherlands"
+                  }
+                },
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/soccer/team/_/id/449/netherlands"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 33303,
+            "type": "league",
+            "uid": "s:600~l:606",
+            "guid": "34f478c4-cf9a-35da-abd5-33db021e09d2",
+            "description": "FIFA World Cup",
+            "sportId": 600,
+            "leagueId": 4,
+            "league": {
+              "id": 606,
+              "description": "FIFA World Cup",
+              "abbreviation": "FIFA World Cup",
+              "links": {
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/worldcup/"
+                  }
+                },
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/worldcup/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "guid",
+            "guid": "119cfa41-71d4-39bf-a790-6273a52b0259"
+          },
+          {
+            "type": "guid",
+            "guid": "52313677-19f8-b106-ec91-d8d17e6087fe"
+          },
+          {
+            "type": "guid",
+            "guid": "c350cf83-87c2-aedd-b25b-7e9f3f3fa4dd"
+          },
+          {
+            "type": "guid",
+            "guid": "6236b2ae-6d80-4bff-5c4f-3573ac94bec8"
+          },
+          {
+            "type": "guid",
+            "guid": "34f478c4-cf9a-35da-abd5-33db021e09d2"
+          }
+        ],
+        "premium": false,
+        "links": {
+          "web": {
+            "href": "https://www.espn.com/soccer/story/_/id/49071612/virgil-van-dijk-criticises-world-cup-hydration-breaks"
+          },
+          "mobile": {
+            "href": "http://m.espn.go.com/soccer/story?storyId=49071612"
+          },
+          "api": {
+            "self": {
+              "href": "https://content.core.api.espn.com/v1/sports/news/49071612"
+            }
+          },
+          "app": {
+            "sportscenter": {
+              "href": "sportscenter://x-callback-url/showStory?uid=49071612"
+            }
+          }
+        },
+        "byline": "Jamie Barton"
+      },
+      {
+        "id": 49071185,
+        "nowId": "1-49071185",
+        "contentKey": "49071185-1-6-1",
+        "dataSourceIdentifier": "f9550b6bf892b",
+        "type": "Story",
+        "headline": "Yan Diomande lives up to hype in Ivory Coast's win vs. Ecuador",
+        "description": "Yan Diomande came into the World Cup with plenty of buzz, with PSG and Liverpool interested in signing him, and his performance Sunday night is going to add fuel to the transfer hype train.",
+        "lastModified": "2026-06-15T14:44:53Z",
+        "published": "2026-06-15T14:44:53Z",
+        "images": [
+          {
+            "dataSourceIdentifier": "d2ded07ed8c7c",
+            "id": 49071445,
+            "type": "header",
+            "name": "Yan Diomande 260615 [1296x729]",
+            "credit": "Joosep Martinson - FIFA/FIFA via Getty Images",
+            "height": 729,
+            "width": 1296,
+            "url": "https://a.espncdn.com/photo/2026/0615/r1673531_1296x729_16-9.jpg"
+          },
+          {
+            "type": "Media",
+            "name": "Onuoha praises Diomande's impact in Ivory Coast's win over Ecuador",
+            "caption": "Onuoha praises Diomande's impact in Ivory Coast's win over Ecuador",
+            "height": 324,
+            "width": 576,
+            "url": "https://a.espncdn.com/media/motion/2026/0614/dm_260614_COM_SOC_News_Onuoha_praises_Diomandes_impact_in_Ivory_Coasts_win_over_Ecuador_20260614_GLOBAL/dm_260614_COM_SOC_News_Onuoha_praises_Diomandes_impact_in_Ivory_Coasts_win_over_Ecuador_20260614_GLOBAL.jpg"
+          }
+        ],
+        "categories": [
+          {
+            "id": 33303,
+            "type": "league",
+            "uid": "s:600~l:606",
+            "guid": "34f478c4-cf9a-35da-abd5-33db021e09d2",
+            "description": "FIFA World Cup",
+            "sportId": 600,
+            "leagueId": 4,
+            "league": {
+              "id": 606,
+              "description": "FIFA World Cup",
+              "abbreviation": "FIFA World Cup",
+              "links": {
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/worldcup/"
+                  }
+                },
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/worldcup/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 81497,
+            "type": "league",
+            "uid": "s:600",
+            "guid": "119cfa41-71d4-39bf-a790-6273a52b0259",
+            "description": "Soccer",
+            "sportId": 600,
+            "leagueId": 600,
+            "league": {
+              "id": 600,
+              "description": "Soccer",
+              "links": {
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/"
+                  }
+                },
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 518441,
+            "type": "topic",
+            "guid": "c20f7f80-f88e-4084-6567-d1bf00c52bf0",
+            "description": "soccer transfers",
+            "sportId": 0,
+            "topicId": 3
+          },
+          {
+            "id": 72596,
+            "type": "team",
+            "uid": "s:600~t:4789",
+            "guid": "6fcf839e-eb1a-be06-675f-a22ee120dcdb",
+            "description": "Ivory Coast",
+            "sportId": 600,
+            "teamId": 4789,
+            "team": {
+              "id": 4789,
+              "description": "Ivory Coast",
+              "links": {
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/soccer/team/_/id/4789/ivory-coast"
+                  }
+                },
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/soccer/team/_/id/4789/ivory-coast"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 135135,
+            "type": "team",
+            "uid": "s:600~t:209",
+            "guid": "4defd35b-125e-5760-bf29-7c02b787e68b",
+            "description": "Ecuador",
+            "sportId": 600,
+            "teamId": 209,
+            "team": {
+              "id": 209,
+              "description": "Ecuador",
+              "links": {
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/soccer/team/_/id/209/ecuador"
+                  }
+                },
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/soccer/team/_/id/209/ecuador"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 711665,
+            "type": "athlete",
+            "uid": "s:600~a:402479",
+            "guid": "6065a5f6-fdeb-38d3-814e-9f80224542b7",
+            "description": "Yan Diomande",
+            "sportId": 600,
+            "athleteId": 402479,
+            "athlete": {
+              "id": 402479,
+              "description": "Yan Diomande",
+              "links": {
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/soccer/player/_/id/402479/yan-diomande"
+                  }
+                },
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/soccer/player/_/id/402479/yan-diomande"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "guid",
+            "guid": "34f478c4-cf9a-35da-abd5-33db021e09d2"
+          },
+          {
+            "type": "guid",
+            "guid": "119cfa41-71d4-39bf-a790-6273a52b0259"
+          },
+          {
+            "type": "guid",
+            "guid": "c20f7f80-f88e-4084-6567-d1bf00c52bf0"
+          },
+          {
+            "type": "guid",
+            "guid": "6fcf839e-eb1a-be06-675f-a22ee120dcdb"
+          },
+          {
+            "type": "guid",
+            "guid": "4defd35b-125e-5760-bf29-7c02b787e68b"
+          },
+          {
+            "type": "guid",
+            "guid": "6065a5f6-fdeb-38d3-814e-9f80224542b7"
+          }
+        ],
+        "premium": false,
+        "links": {
+          "web": {
+            "href": "https://www.espn.com/soccer/story/_/id/49071185/yan-diomande-lives-hype-ivory-coast-win-vs-ecuador"
+          },
+          "mobile": {
+            "href": "http://m.espn.go.com/soccer/story?storyId=49071185"
+          },
+          "api": {
+            "self": {
+              "href": "https://content.core.api.espn.com/v1/sports/news/49071185"
+            }
+          },
+          "app": {
+            "sportscenter": {
+              "href": "sportscenter://x-callback-url/showStory?uid=49071185"
+            }
+          }
+        },
+        "byline": "Gabriele Marcotti"
+      },
+      {
+        "id": 49070405,
+        "nowId": "1-49070405",
+        "contentKey": "49070405-1-6-1",
+        "dataSourceIdentifier": "dbfe44eff04d5",
+        "type": "Story",
+        "headline": "Deserts, tornadoes and a Lewis Capaldi freebie - inside Scotland fan's 3,000-mile World Cup 'Tartan Trek'",
+        "description": "Scotland fan Craig Ferguson tells ESPN's Mark Donaldson about his 3,000-mile 'Tartan Trek' across the U.S. and how he raised more than £1 million for charity.",
+        "lastModified": "2026-06-15T14:14:10Z",
+        "published": "2026-06-15T14:14:10Z",
+        "images": [
+          {
+            "dataSourceIdentifier": "5af11f193c72a",
+            "id": 49070758,
+            "type": "header",
+            "name": "Scotland fan Craig Ferguson at Finish Line Scotland fan Craig Ferguson at the finish line at Boston Common Soldiers & Sailors Monument after walking across the US\n [1296x729]",
+            "caption": "Craig Ferguson was welcomed to Boston by thousands of supporters who had been following his journey on social media.",
+            "alt": "Scotland fan Craig Ferguson at Finish Line Scotland fan Craig Ferguson at the finish line at Boston Common Soldiers & Sailors Monument after walking across the US",
+            "credit": "Andrew Milligan/PA Images via Getty Images",
+            "height": 729,
+            "width": 1296,
+            "url": "https://a.espncdn.com/photo/2026/0615/r1673507_1296x729_16-9.jpg"
+          },
+          {
+            "dataSourceIdentifier": "721268d05d3c8",
+            "id": 49070798,
+            "type": "header",
+            "name": "Scotland fan Craig Ferguson arrives at Boston Common after a 3,000-mile Tartan Trek across the US\n [1296x729]",
+            "caption": "Craig Ferguson's walk across the United States has raised more than £1 million for charity.",
+            "alt": "Scotland fan Craig Ferguson arrives at Boston Common after a 3,000-mile Tartan Trek across the US",
+            "credit": "Craig Williamson/SNS Group via Getty Images",
+            "height": 729,
+            "width": 1296,
+            "url": "https://a.espncdn.com/photo/2026/0615/r1673510_1296x729_16-9.jpg"
+          },
+          {
+            "dataSourceIdentifier": "187d297ecbd41",
+            "id": 49070699,
+            "type": "header",
+            "name": "Scotland fan Craig Ferguson arrives at Boston Common after a 3,000-mile Tartan Trek across the US [1296x518]",
+            "caption": "Craig Ferguson expected to miss his fundraising target, but received a £400,000 donation from the Scottish government on the final day of his four-month walk.",
+            "alt": "Scotland fan Craig Ferguson arrives at Boston Common after a 3,000-mile Tartan Trek across the US",
+            "credit": "Craig Williamson/SNS Group via Getty Images",
+            "height": 518,
+            "width": 1296,
+            "url": "https://a.espncdn.com/photo/2026/0615/r1673504_1296x518_5-2.jpg"
+          },
+          {
+            "dataSourceIdentifier": "1b0f67861bc0f",
+            "id": 49070725,
+            "type": "header",
+            "name": "Scotland fans with fundraising football fan Craig Ferguson (second right), who yesterday completed his walk across the US\n [1296x729]",
+            "caption": "Craig Ferguson's achievement made him a VIP among the Scottish contingent in Boston for the country's World Cup opener.",
+            "alt": "Scotland fans with fundraising football fan Craig Ferguson (second right), who yesterday completed his walk across the US",
+            "credit": "Andrew Milligan/PA Images via Getty Images",
+            "height": 729,
+            "width": 1296,
+            "url": "https://a.espncdn.com/photo/2026/0615/r1673506_1296x729_16-9.jpg"
+          },
+          {
+            "type": "Media",
+            "name": "Scotland fans march to Fenway Park with bagpipes in Boston",
+            "caption": "Scotland fans march to Fenway Park with bagpipes in Boston",
+            "height": 324,
+            "width": 576,
+            "url": "https://a.espncdn.com/media/motion/2026/0614/dm_260614_COM_SOC_News_Scotland_fans_march_to_Fenway_Park_with_bagpipes_in_Boston_20260614_GLOBAL_FIFA_WOR/dm_260614_COM_SOC_News_Scotland_fans_march_to_Fenway_Park_with_bagpipes_in_Boston_20260614_GLOBAL_FIFA_WOR.jpg"
+          }
+        ],
+        "categories": [
+          {
+            "id": 81497,
+            "type": "league",
+            "uid": "s:600",
+            "guid": "119cfa41-71d4-39bf-a790-6273a52b0259",
+            "description": "Soccer",
+            "sportId": 600,
+            "leagueId": 600,
+            "league": {
+              "id": 600,
+              "description": "Soccer",
+              "links": {
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/"
+                  }
+                },
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 33303,
+            "type": "league",
+            "uid": "s:600~l:606",
+            "guid": "34f478c4-cf9a-35da-abd5-33db021e09d2",
+            "description": "FIFA World Cup",
+            "sportId": 600,
+            "leagueId": 4,
+            "league": {
+              "id": 606,
+              "description": "FIFA World Cup",
+              "abbreviation": "FIFA World Cup",
+              "links": {
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/worldcup/"
+                  }
+                },
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/worldcup/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 142364,
+            "type": "team",
+            "uid": "s:600~t:580",
+            "guid": "cc39ec4a-4e7a-5018-879a-7128a89b4028",
+            "description": "Scotland",
+            "sportId": 600,
+            "teamId": 580,
+            "team": {
+              "id": 580,
+              "description": "Scotland",
+              "links": {
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/soccer/team/_/id/580/scotland"
+                  }
+                },
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/soccer/team/_/id/580/scotland"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "guid",
+            "guid": "119cfa41-71d4-39bf-a790-6273a52b0259"
+          },
+          {
+            "type": "guid",
+            "guid": "34f478c4-cf9a-35da-abd5-33db021e09d2"
+          },
+          {
+            "type": "guid",
+            "guid": "cc39ec4a-4e7a-5018-879a-7128a89b4028"
+          }
+        ],
+        "premium": false,
+        "links": {
+          "web": {
+            "href": "https://www.espn.com/soccer/story/_/id/49070405/deserts-tornadoes-lewis-capaldi-freebie-scotland-fan-surreal-3000-mile-world-cup-tartan-trek-craig-ferguson"
+          },
+          "mobile": {
+            "href": "http://m.espn.go.com/soccer/story?storyId=49070405"
+          },
+          "api": {
+            "self": {
+              "href": "https://content.core.api.espn.com/v1/sports/news/49070405"
+            }
+          },
+          "app": {
+            "sportscenter": {
+              "href": "sportscenter://x-callback-url/showStory?uid=49070405"
+            }
+          }
+        },
+        "byline": "Mark Donaldson"
+      },
+      {
+        "id": 49068445,
+        "nowId": "1-49068445",
+        "contentKey": "49068445-1-6-1",
+        "dataSourceIdentifier": "c838325e0bbf0",
+        "type": "Story",
+        "headline": "7 reasons Ivory Coast will finally break their World Cup curse after triumph in 2026 opener",
+        "description": "Beyond the three points, here are seven reasons why we're convinced that this is finally the year when the Elephants reach the knockouts.",
+        "lastModified": "2026-06-15T13:46:02Z",
+        "published": "2026-06-15T13:46:02Z",
+        "images": [
+          {
+            "dataSourceIdentifier": "6a40aef0c5809",
+            "id": 49066615,
+            "type": "header",
+            "name": "Ivory Coast celeb vs Ecuador_260614 [608x342]",
+            "caption": "Ivory Coast players celebrate after scoring a goal against Ecuador at the World Cup.",
+            "alt": "Ivory Coast players celebrate after scoring a goal against Ecuador at the World Cup.",
+            "credit": "Getty Images",
+            "height": 342,
+            "width": 608,
+            "url": "https://a.espncdn.com/photo/2026/0615/r1673315_608x342_16-9.jpg"
+          },
+          {
+            "dataSourceIdentifier": "7a2a0e4a38bc0",
+            "id": 43580597,
+            "type": "header",
+            "name": "Ivory Coast AFCON [608x342]",
+            "caption": "Ivory Coast forwards Max-Alain Gradel (R) and Simon Adingra (L) kiss the Africa Cup of Nations trophy after winning the tournament in 2024.",
+            "credit": "FRANCK FIFE/AFP via Getty Images",
+            "height": 342,
+            "width": 608,
+            "url": "https://a.espncdn.com/photo/2025/0127/r1443820_608x342_16-9.jpg"
+          },
+          {
+            "dataSourceIdentifier": "550b74fca6beb",
+            "id": 49066444,
+            "type": "header",
+            "name": "Ivory Coast shoot v Ecuador 260614 [608x342]",
+            "credit": "CHARLY TRIBALLEAU / AFP via Getty Images",
+            "height": 342,
+            "width": 608,
+            "url": "https://a.espncdn.com/photo/2026/0615/r1673298_608x342_16-9.jpg"
+          },
+          {
+            "type": "Media",
+            "name": "Onuoha praises Diomande's impact in Ivory Coast's win over Ecuador",
+            "caption": "Onuoha praises Diomande's impact in Ivory Coast's win over Ecuador",
+            "height": 324,
+            "width": 576,
+            "url": "https://a.espncdn.com/media/motion/2026/0614/dm_260614_COM_SOC_News_Onuoha_praises_Diomandes_impact_in_Ivory_Coasts_win_over_Ecuador_20260614_GLOBAL/dm_260614_COM_SOC_News_Onuoha_praises_Diomandes_impact_in_Ivory_Coasts_win_over_Ecuador_20260614_GLOBAL.jpg"
+          }
+        ],
+        "categories": [
+          {
+            "id": 81497,
+            "type": "league",
+            "uid": "s:600",
+            "guid": "119cfa41-71d4-39bf-a790-6273a52b0259",
+            "description": "Soccer",
+            "sportId": 600,
+            "leagueId": 600,
+            "league": {
+              "id": 600,
+              "description": "Soccer",
+              "links": {
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/"
+                  }
+                },
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 33303,
+            "type": "league",
+            "uid": "s:600~l:606",
+            "guid": "34f478c4-cf9a-35da-abd5-33db021e09d2",
+            "description": "FIFA World Cup",
+            "sportId": 600,
+            "leagueId": 4,
+            "league": {
+              "id": 606,
+              "description": "FIFA World Cup",
+              "abbreviation": "FIFA World Cup",
+              "links": {
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/worldcup/"
+                  }
+                },
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/worldcup/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 72596,
+            "type": "team",
+            "uid": "s:600~t:4789",
+            "guid": "6fcf839e-eb1a-be06-675f-a22ee120dcdb",
+            "description": "Ivory Coast",
+            "sportId": 600,
+            "teamId": 4789,
+            "team": {
+              "id": 4789,
+              "description": "Ivory Coast",
+              "links": {
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/soccer/team/_/id/4789/ivory-coast"
+                  }
+                },
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/soccer/team/_/id/4789/ivory-coast"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 711665,
+            "type": "athlete",
+            "uid": "s:600~a:402479",
+            "guid": "6065a5f6-fdeb-38d3-814e-9f80224542b7",
+            "description": "Yan Diomande",
+            "sportId": 600,
+            "athleteId": 402479,
+            "athlete": {
+              "id": 402479,
+              "description": "Yan Diomande",
+              "links": {
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/soccer/player/_/id/402479/yan-diomande"
+                  }
+                },
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/soccer/player/_/id/402479/yan-diomande"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 242419,
+            "type": "athlete",
+            "uid": "s:600~a:194711",
+            "guid": "4605074c-aefe-98f6-5d62-9ab5e740d2e2",
+            "description": "Franck Kessié",
+            "sportId": 600,
+            "athleteId": 194711,
+            "athlete": {
+              "id": 194711,
+              "description": "Franck Kessié",
+              "links": {
+                "web": {
+                  "athletes": {
+                    "href": "https://www.espn.com/soccer/player/_/id/194711/franck-kessie"
+                  }
+                },
+                "mobile": {
+                  "athletes": {
+                    "href": "https://www.espn.com/soccer/player/_/id/194711/franck-kessie"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 702571,
+            "type": "contributor",
+            "guid": "f13d8b66-caf7-3a9a-ada3-7e83964ffbbc",
+            "description": "180530 COLUMNIST PROFILE Ed Dove",
+            "slug": "180530-columnist-profile-ed-dove",
+            "contributor": {
+              "id": 3335,
+              "description": "180530 COLUMNIST PROFILE Ed Dove"
+            }
+          },
+          {
+            "type": "guid",
+            "guid": "119cfa41-71d4-39bf-a790-6273a52b0259"
+          },
+          {
+            "type": "guid",
+            "guid": "34f478c4-cf9a-35da-abd5-33db021e09d2"
+          },
+          {
+            "type": "guid",
+            "guid": "6fcf839e-eb1a-be06-675f-a22ee120dcdb"
+          },
+          {
+            "type": "guid",
+            "guid": "6065a5f6-fdeb-38d3-814e-9f80224542b7"
+          },
+          {
+            "type": "guid",
+            "guid": "4605074c-aefe-98f6-5d62-9ab5e740d2e2"
+          },
+          {
+            "type": "guid",
+            "guid": "f13d8b66-caf7-3a9a-ada3-7e83964ffbbc"
+          }
+        ],
+        "premium": false,
+        "links": {
+          "web": {
+            "href": "https://www.espn.com/espn/story/_/id/49068445/7-reasons-ivory-coast-break-world-cup-curse-triumph-opener-2026"
+          },
+          "mobile": {
+            "href": "http://m.espn.go.com/wireless/story?storyId=49068445"
+          },
+          "api": {
+            "self": {
+              "href": "https://content.core.api.espn.com/v1/sports/news/49068445"
+            }
+          },
+          "app": {
+            "sportscenter": {
+              "href": "sportscenter://x-callback-url/showStory?uid=49068445"
+            }
+          }
+        },
+        "byline": "Ed Dove"
+      },
+      {
+        "id": 49071478,
+        "nowId": "1-49071478",
+        "contentKey": "49071478-1-5-1",
+        "dataSourceIdentifier": "bf0665ad5b872",
+        "type": "HeadlineNews",
+        "headline": "Sabri Lamouchi expecting sack by Tunisia before next World Cup game - sources",
+        "description": "Sabri Lamouchi is expecting to be sacked as Tunisia boss, sources told ESPN.",
+        "lastModified": "2026-06-15T13:51:04Z",
+        "published": "2026-06-15T13:51:04Z",
+        "images": [
+          {
+            "dataSourceIdentifier": "41e0a3e235131",
+            "id": 49070935,
+            "type": "header",
+            "name": "Lamouchi [1296x729]",
+            "credit": "Getty",
+            "height": 729,
+            "width": 1296,
+            "url": "https://a.espncdn.com/photo/2026/0615/r1673517_1296x729_16-9.jpg"
+          }
+        ],
+        "categories": [
+          {
+            "id": 409224,
+            "type": "topic",
+            "guid": "52313677-19f8-b106-ec91-d8d17e6087fe",
+            "description": "news",
+            "sportId": 0,
+            "topicId": 781
+          },
+          {
+            "id": 81497,
+            "type": "league",
+            "uid": "s:600",
+            "guid": "119cfa41-71d4-39bf-a790-6273a52b0259",
+            "description": "Soccer",
+            "sportId": 600,
+            "leagueId": 600,
+            "league": {
+              "id": 600,
+              "description": "Soccer",
+              "links": {
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/"
+                  }
+                },
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 142399,
+            "type": "team",
+            "uid": "s:600~t:659",
+            "guid": "11090cca-6664-482e-ceb7-3b70b3297cc7",
+            "description": "Tunisia",
+            "sportId": 600,
+            "teamId": 659,
+            "team": {
+              "id": 659,
+              "description": "Tunisia",
+              "links": {
+                "web": {
+                  "teams": {
+                    "href": "https://www.espn.com/soccer/team/_/id/659/tunisia"
+                  }
+                },
+                "mobile": {
+                  "teams": {
+                    "href": "https://www.espn.com/soccer/team/_/id/659/tunisia"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 33303,
+            "type": "league",
+            "uid": "s:600~l:606",
+            "guid": "34f478c4-cf9a-35da-abd5-33db021e09d2",
+            "description": "FIFA World Cup",
+            "sportId": 600,
+            "leagueId": 4,
+            "league": {
+              "id": 606,
+              "description": "FIFA World Cup",
+              "abbreviation": "FIFA World Cup",
+              "links": {
+                "web": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/worldcup/"
+                  }
+                },
+                "mobile": {
+                  "leagues": {
+                    "href": "https://www.espn.com/soccer/worldcup/"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": 702571,
+            "type": "contributor",
+            "guid": "f13d8b66-caf7-3a9a-ada3-7e83964ffbbc",
+            "description": "180530 COLUMNIST PROFILE Ed Dove",
+            "slug": "180530-columnist-profile-ed-dove",
+            "contributor": {
+              "id": 3335,
+              "description": "180530 COLUMNIST PROFILE Ed Dove"
+            }
+          },
+          {
+            "type": "guid",
+            "guid": "52313677-19f8-b106-ec91-d8d17e6087fe"
+          },
+          {
+            "type": "guid",
+            "guid": "119cfa41-71d4-39bf-a790-6273a52b0259"
+          },
+          {
+            "type": "guid",
+            "guid": "11090cca-6664-482e-ceb7-3b70b3297cc7"
+          },
+          {
+            "type": "guid",
+            "guid": "34f478c4-cf9a-35da-abd5-33db021e09d2"
+          },
+          {
+            "type": "guid",
+            "guid": "f13d8b66-caf7-3a9a-ada3-7e83964ffbbc"
+          }
+        ],
+        "premium": false,
+        "links": {
+          "web": {
+            "href": "https://www.espn.com/soccer/story/_/id/49071478/sabri-lamouchi-expecting-sack-tunisia-heavy-world-cup-defeat-sources"
+          },
+          "mobile": {
+            "href": "http://m.espn.go.com/soccer/story?storyId=49071478"
+          },
+          "api": {
+            "self": {
+              "href": "https://content.core.api.espn.com/v1/sports/news/49071478"
+            }
+          },
+          "app": {
+            "sportscenter": {
+              "href": "sportscenter://x-callback-url/showStory?uid=49071478"
+            }
+          }
+        },
+        "byline": "Julien Laurens and Ed Dove"
+      }
+    ]
+  },
+  "rosters": [
+    {
+      "homeAway": "home",
+      "winner": false,
+      "team": {
+        "id": "469",
+        "abbreviation": "IRN",
+        "displayName": "Iran",
+        "color": "FFFFFF",
+        "alternateColor": "da0000",
+        "logos": [
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/countries/500/irn.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "default"
+            ],
+            "lastUpdated": "2018-06-05T12:06Z"
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/irn.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "dark"
+            ],
+            "lastUpdated": "2018-06-05T12:06Z"
+          }
+        ]
+      }
+    },
+    {
+      "homeAway": "away",
+      "winner": false,
+      "team": {
+        "id": "2666",
+        "abbreviation": "NZL",
+        "displayName": "New Zealand",
+        "color": "000000",
+        "alternateColor": "ffffff",
+        "logos": [
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/countries/500/nzl.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "default"
+            ],
+            "lastUpdated": "2023-10-25T16:21Z"
+          },
+          {
+            "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/nzl.png",
+            "width": 500,
+            "height": 500,
+            "alt": "",
+            "rel": [
+              "full",
+              "dark"
+            ],
+            "lastUpdated": "2023-10-25T16:21Z"
+          }
+        ]
+      }
+    }
+  ],
+  "videos": [
+    {
+      "id": 49019508,
+      "cerebroId": "6a2974434fdb7939c6c3b5b8",
+      "source": "espn",
+      "headline": "Iran's Jahanbakhsh: We're in the U.S. to call for peace and unity",
+      "description": "Iran forward Alireza Jahanbakhsh tells ESPN's Jeff Carlisle how his national team feel about playing in the U.S., amid ongoing conflict between the two nations.",
+      "lastModified": "2026-06-10T14:30:43Z",
+      "originalPublishDate": "2026-06-10T14:27:15Z",
+      "duration": 214,
+      "timeRestrictions": {
+        "embargoDate": "2026-06-10T14:21:41Z",
+        "expirationDate": "2030-06-13T14:21:41Z"
+      },
+      "deviceRestrictions": {
+        "type": "whitelist",
+        "devices": [
+          "settop",
+          "tablet",
+          "handset",
+          "ipad",
+          "desktop"
+        ]
+      },
+      "thumbnail": "https://a.espncdn.com/media/motion/2026/0610/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity.jpg",
+      "links": {
+        "web": {
+          "href": "https://www.espn.com/video/clip/_/id/49019508/us-call-peace-unity",
+          "self": {
+            "href": "https://www.espn.com/video/clip/_/id/49019508/us-call-peace-unity",
+            "dsi": {
+              "href": "https://www.espn.com/video/clip?id=36f7ad38f5338"
+            }
+          }
+        },
+        "mobile": {
+          "href": "https://watch.auth.api.espn.com/video/auth/brightcove/76901ca9-5af1-49a1-9f9a-246a86971800/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/49019508/us-call-peace-unity",
+          "source": {
+            "href": "https://media.video-cdn.espn.com/motion/2026/0610/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity.mp4"
+          },
+          "alert": {
+            "href": "https://m.espn.com/general/video/videoAlert?vid=49019508"
+          },
+          "streaming": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/76901ca9-5af1-49a1-9f9a-246a86971800/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/49019508/us-call-peace-unity"
+          },
+          "progressiveDownload": {
+            "href": "https://watch.auth.api.espn.com/video/auth/brightcove/76901ca9-5af1-49a1-9f9a-246a86971800/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/49019508/us-call-peace-unity"
+          }
+        },
+        "api": {
+          "self": {
+            "href": "https://content.core.api.espn.com/v1/video/clips/49019508"
+          },
+          "artwork": {
+            "href": "https://artwork.api.espn.com/artwork/collections/media/76901ca9-5af1-49a1-9f9a-246a86971800"
+          }
+        },
+        "source": {
+          "href": "https://media.video-cdn.espn.com/motion/2026/0610/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity_360p30_1464k.mp4",
+          "mezzanine": {
+            "href": "https://media.video-origin.espn.com/espnvideo/2026/0610/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity.mp4"
+          },
+          "flash": {
+            "href": "https://media.video-cdn.espn.com/motion/2026/0610/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity.smil"
+          },
+          "hds": {
+            "href": "https://hds.video-cdn.espn.com/z/motion/2026/0610/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity_rel.smil/manifest.f4m"
+          },
+          "HLS": {
+            "href": "https://service-pkgespn.akamaized.net/opp/hls/espn/2026/0610/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity/playlist.m3u8",
+            "HD": {
+              "href": "https://service-pkgespn.akamaized.net/opp/hls/espn/2026/0610/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity/playlist.m3u8"
+            },
+            "cmaf": {
+              "href": "https://service-pkgespn.akamaized.net/opp/cmaf/espn/2026/0610/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity/playlist.m3u8"
+            },
+            "shield": {
+              "href": "https://watch.auth.api.espn.com/video/auth/media/76901ca9-5af1-49a1-9f9a-246a86971800/asset"
+            }
+          },
+          "HD": {
+            "href": "https://media.video-cdn.espn.com/motion/2026/0610/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity_720p30_2896k.mp4"
+          },
+          "full": {
+            "href": "https://media.video-cdn.espn.com/motion/2026/0610/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity/dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity_360p30_1464k.mp4"
+          }
+        },
+        "sportscenter": {
+          "href": "sportscenter://x-callback-url/showVideo?videoID=49019508&videoDSI=36f7ad38f5338"
+        }
+      },
+      "ad": {
+        "sport": "Soccer",
+        "bundle": "espnfc"
+      },
+      "tracking": {
+        "sportName": "soccer",
+        "leagueName": "FIFA World Cup",
+        "coverageType": "Interview",
+        "trackingName": "COM_SOC Interview (Iran’s Jahanbakhsh: We’re in the U.S. to call for peace and unity) 2026/06/10",
+        "trackingId": "dm_260610_Irans_Jahanbakhsh_Were_in_the_US_to_call_for_peace_and_unity"
+      }
+    }
+  ],
+  "header": {
+    "id": "760427",
+    "uid": "s:600~l:606~e:760427",
+    "season": {
+      "year": 2026,
+      "current": true,
+      "type": 13802,
+      "name": "2026 FIFA World Cup, Group Stage"
+    },
+    "timeValid": true,
+    "competitions": [
+      {
+        "id": "760427",
+        "uid": "s:600~l:606~e:760427~c:760427",
+        "date": "2026-06-16T01:00Z",
+        "neutralSite": false,
+        "conferenceCompetition": false,
+        "boxscoreAvailable": true,
+        "commentaryAvailable": false,
+        "liveAvailable": false,
+        "onWatchESPN": false,
+        "recent": false,
+        "wallclockAvailable": false,
+        "boxscoreSource": "full",
+        "playByPlaySource": "full",
+        "competitors": [
+          {
+            "id": "469",
+            "uid": "s:600~t:469",
+            "order": 0,
+            "homeAway": "home",
+            "winner": false,
+            "team": {
+              "id": "469",
+              "guid": "bf49dbeb-e7e8-b8f1-27e8-ae3c730ac278",
+              "uid": "s:600~t:469",
+              "location": "Iran",
+              "name": "Iran",
+              "abbreviation": "IRN",
+              "displayName": "Iran",
+              "shortDisplayName": "Iran",
+              "color": "FFFFFF",
+              "alternateColor": "da0000",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500/irn.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2018-06-05T12:06Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/irn.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2018-06-05T12:06Z"
+                }
+              ],
+              "groups": {
+                "name": "Group G"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "clubhouse",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/soccer/team/_/id/469/iran",
+                  "text": "Clubhouse"
+                }
+              ],
+              "form": "WWWLL"
+            },
+            "record": [
+              {
+                "type": "total",
+                "summary": "0-0-0",
+                "displayValue": "0-0-0"
+              },
+              {
+                "type": "points",
+                "summary": "0",
+                "displayValue": "0"
+              }
+            ],
+            "groups": {
+              "abbreviation": "Group G"
+            },
+            "possession": false
+          },
+          {
+            "id": "2666",
+            "uid": "s:600~t:2666",
+            "order": 1,
+            "homeAway": "away",
+            "winner": false,
+            "team": {
+              "id": "2666",
+              "guid": "bbce1717-aef1-fa94-c502-16a059f85d81",
+              "uid": "s:600~t:2666",
+              "location": "New Zealand",
+              "name": "New Zealand",
+              "abbreviation": "NZL",
+              "displayName": "New Zealand",
+              "shortDisplayName": "New Zealand",
+              "color": "000000",
+              "alternateColor": "ffffff",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500/nzl.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2023-10-25T16:21Z"
+                },
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500-dark/nzl.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "dark"
+                  ],
+                  "lastUpdated": "2023-10-25T16:21Z"
+                }
+              ],
+              "groups": {
+                "name": "Group G"
+              },
+              "links": [
+                {
+                  "rel": [
+                    "clubhouse",
+                    "desktop",
+                    "team"
+                  ],
+                  "href": "https://www.espn.com/soccer/team/_/id/2666/new-zealand",
+                  "text": "Clubhouse"
+                }
+              ],
+              "form": "LLWLL"
+            },
+            "record": [
+              {
+                "type": "total",
+                "summary": "0-0-0",
+                "displayValue": "0-0-0"
+              },
+              {
+                "type": "points",
+                "summary": "0",
+                "displayValue": "0"
+              }
+            ],
+            "groups": {
+              "abbreviation": "Group G"
+            },
+            "possession": false
+          }
+        ],
+        "notes": [],
+        "status": {
+          "type": {
+            "id": "1",
+            "name": "STATUS_SCHEDULED",
+            "state": "pre",
+            "completed": false,
+            "description": "Scheduled",
+            "detail": "Mon, June 15th at 9:00 PM EDT",
+            "shortDetail": "6/15 - 9:00 PM EDT"
+          }
+        },
+        "broadcasts": [
+          {
+            "type": {
+              "id": "1",
+              "shortName": "TV"
+            },
+            "market": {
+              "id": "1",
+              "type": "National"
+            },
+            "media": {
+              "shortName": "FS1"
+            },
+            "lang": "en",
+            "region": "us",
+            "isNational": true
+          },
+          {
+            "type": {
+              "id": "1",
+              "shortName": "TV"
+            },
+            "market": {},
+            "media": {
+              "shortName": "Tele"
+            },
+            "lang": "en",
+            "region": "us",
+            "isNational": false
+          },
+          {
+            "type": {
+              "id": "4",
+              "shortName": "STREAMING"
+            },
+            "market": {},
+            "media": {
+              "shortName": "Peacock"
+            },
+            "lang": "en",
+            "region": "us",
+            "isNational": false
+          }
+        ],
+        "groups": {
+          "id": "7",
+          "name": "Group G",
+          "abbreviation": "Group G"
+        },
+        "isFinal": false,
+        "isThirdPlace": false,
+        "altGameNote": "FIFA World Cup, Group G",
+        "boxscoreMinutes": false,
+        "shotMapAvailable": true
+      }
+    ],
+    "links": [
+      {
+        "rel": [
+          "summary",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/soccer/match/_/gameId/760427/new-zealand-iran",
+        "text": "Summary",
+        "shortText": "Summary",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "rel": [
+          "stats",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/soccer/matchstats/_/gameId/760427",
+        "text": "Statistics",
+        "shortText": "Statistics",
+        "isExternal": false,
+        "isPremium": false
+      },
+      {
+        "rel": [
+          "videos",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/soccer/video/_/gameId/760427",
+        "text": "Videos",
+        "shortText": "Videos",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ],
+    "league": {
+      "id": "606",
+      "uid": "s:600~l:606",
+      "name": "FIFA World Cup",
+      "abbreviation": "FIFA World Cup",
+      "shortName": "FIFA World Cup",
+      "midsizeName": "FIFA.WORLD",
+      "slug": "fifa.world",
+      "isTournament": true,
+      "links": [
+        {
+          "rel": [
+            "index",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/soccer/worldcup/",
+          "text": "Index"
+        },
+        {
+          "rel": [
+            "index",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:606",
+          "text": "Index"
+        },
+        {
+          "rel": [
+            "schedule",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/soccer/schedule/_/league/fifa.world",
+          "text": "Schedule"
+        },
+        {
+          "rel": [
+            "schedule",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:606&section=scores",
+          "text": "Schedule"
+        },
+        {
+          "rel": [
+            "standings",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/soccer/table/_/league/fifa.world",
+          "text": "Standings"
+        },
+        {
+          "rel": [
+            "standings",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:606&section=standings",
+          "text": "Standings"
+        },
+        {
+          "rel": [
+            "scores",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/soccer/scoreboard/_/league/fifa.world",
+          "text": "Scores"
+        },
+        {
+          "rel": [
+            "scores",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:606&section=scores",
+          "text": "Scores"
+        },
+        {
+          "rel": [
+            "stats",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/soccer/stats/_/league/fifa.world",
+          "text": "Stats"
+        },
+        {
+          "rel": [
+            "stats",
+            "sportscenter",
+            "app",
+            "league"
+          ],
+          "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:606&section=stats",
+          "text": "Stats"
+        },
+        {
+          "rel": [
+            "teams",
+            "desktop",
+            "league"
+          ],
+          "href": "https://www.espn.com/soccer/teams/_/league/fifa.world",
+          "text": "Teams"
+        }
+      ],
+      "logos": [
+        {
+          "href": "https://a.espncdn.com/i/leaguelogos/soccer/500/4.png",
+          "rel": [
+            "full",
+            "default"
+          ]
+        },
+        {
+          "href": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/4.png",
+          "rel": [
+            "full",
+            "dark"
+          ]
+        }
+      ]
+    },
+    "linksv4": [
+      {
+        "rel": [
+          "summary",
+          "desktop",
+          "event"
+        ],
+        "href": "https://www.espn.com/soccer/match/_/gameId/760427/new-zealand-iran",
+        "text": "Gamecast",
+        "shortText": "Summary",
+        "isExternal": false,
+        "isPremium": false
+      }
+    ]
+  },
+  "wallclockAvailable": false,
+  "meta": {
+    "gp_topic": "gp-soccer-fifa.world-760427",
+    "gameSwitcherEnabled": true,
+    "picker_topic": "picker-soccer-fifa.world",
+    "gameState": "pre"
+  },
+  "standings": {
+    "fullViewLink": {
+      "text": "Full Table",
+      "href": "https://www.espn.com/soccer/table/_/league/fifa.world"
+    },
+    "header": "FIFA World Cup Standings",
+    "groups": [
+      {
+        "standings": {
+          "entries": [
+            {
+              "team": "Belgium",
+              "link": "https://www.espn.com/soccer/team/_/id/459/belgium",
+              "id": "459",
+              "uid": "s:600~t:459",
+              "stats": [
+                {
+                  "name": "gamesPlayed",
+                  "displayName": "Games Played",
+                  "shortDisplayName": "GP",
+                  "description": "Number of Games Played",
+                  "abbreviation": "GP",
+                  "type": "gamesplayed",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "losses",
+                  "displayName": "Losses",
+                  "shortDisplayName": "L",
+                  "description": "Losses",
+                  "abbreviation": "L",
+                  "type": "losses",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "pointDifferential",
+                  "displayName": "Goal Difference",
+                  "shortDisplayName": "GD",
+                  "description": "Goal Difference",
+                  "abbreviation": "GD",
+                  "type": "pointdifferential",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "points",
+                  "displayName": "Points",
+                  "shortDisplayName": "P",
+                  "description": "Points",
+                  "abbreviation": "P",
+                  "type": "points",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "ties",
+                  "displayName": "Draws",
+                  "shortDisplayName": "D",
+                  "description": "Draws",
+                  "abbreviation": "D",
+                  "type": "ties",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wins",
+                  "displayName": "Wins",
+                  "shortDisplayName": "W",
+                  "description": "Wins",
+                  "abbreviation": "W",
+                  "type": "wins",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "rank",
+                  "displayName": "Rank",
+                  "shortDisplayName": "Rank",
+                  "description": "Rank",
+                  "abbreviation": "R",
+                  "type": "rank",
+                  "value": 1.0,
+                  "displayValue": "1"
+                },
+                {
+                  "id": "0",
+                  "name": "overall",
+                  "abbreviation": "Total",
+                  "displayName": "Overall",
+                  "shortDisplayName": "OVER",
+                  "description": "Overall Record",
+                  "type": "total",
+                  "summary": "0-0-0",
+                  "displayValue": "0-0-0"
+                }
+              ],
+              "logo": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2023-10-25T16:19Z"
+                }
+              ]
+            },
+            {
+              "team": "Egypt",
+              "link": "https://www.espn.com/soccer/team/_/id/2620/egypt",
+              "id": "2620",
+              "uid": "s:600~t:2620",
+              "stats": [
+                {
+                  "name": "gamesPlayed",
+                  "displayName": "Games Played",
+                  "shortDisplayName": "GP",
+                  "description": "Number of Games Played",
+                  "abbreviation": "GP",
+                  "type": "gamesplayed",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "losses",
+                  "displayName": "Losses",
+                  "shortDisplayName": "L",
+                  "description": "Losses",
+                  "abbreviation": "L",
+                  "type": "losses",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "pointDifferential",
+                  "displayName": "Goal Difference",
+                  "shortDisplayName": "GD",
+                  "description": "Goal Difference",
+                  "abbreviation": "GD",
+                  "type": "pointdifferential",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "points",
+                  "displayName": "Points",
+                  "shortDisplayName": "P",
+                  "description": "Points",
+                  "abbreviation": "P",
+                  "type": "points",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "ties",
+                  "displayName": "Draws",
+                  "shortDisplayName": "D",
+                  "description": "Draws",
+                  "abbreviation": "D",
+                  "type": "ties",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wins",
+                  "displayName": "Wins",
+                  "shortDisplayName": "W",
+                  "description": "Wins",
+                  "abbreviation": "W",
+                  "type": "wins",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "rank",
+                  "displayName": "Rank",
+                  "shortDisplayName": "Rank",
+                  "description": "Rank",
+                  "abbreviation": "R",
+                  "type": "rank",
+                  "value": 2.0,
+                  "displayValue": "2"
+                },
+                {
+                  "id": "0",
+                  "name": "overall",
+                  "abbreviation": "Total",
+                  "displayName": "Overall",
+                  "shortDisplayName": "OVER",
+                  "description": "Overall Record",
+                  "type": "total",
+                  "summary": "0-0-0",
+                  "displayValue": "0-0-0"
+                }
+              ],
+              "logo": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500/egy.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2018-06-05T12:06Z"
+                }
+              ]
+            },
+            {
+              "team": "Iran",
+              "link": "https://www.espn.com/soccer/team/_/id/469/iran",
+              "id": "469",
+              "uid": "s:600~t:469",
+              "stats": [
+                {
+                  "name": "gamesPlayed",
+                  "displayName": "Games Played",
+                  "shortDisplayName": "GP",
+                  "description": "Number of Games Played",
+                  "abbreviation": "GP",
+                  "type": "gamesplayed",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "losses",
+                  "displayName": "Losses",
+                  "shortDisplayName": "L",
+                  "description": "Losses",
+                  "abbreviation": "L",
+                  "type": "losses",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "pointDifferential",
+                  "displayName": "Goal Difference",
+                  "shortDisplayName": "GD",
+                  "description": "Goal Difference",
+                  "abbreviation": "GD",
+                  "type": "pointdifferential",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "points",
+                  "displayName": "Points",
+                  "shortDisplayName": "P",
+                  "description": "Points",
+                  "abbreviation": "P",
+                  "type": "points",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "ties",
+                  "displayName": "Draws",
+                  "shortDisplayName": "D",
+                  "description": "Draws",
+                  "abbreviation": "D",
+                  "type": "ties",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wins",
+                  "displayName": "Wins",
+                  "shortDisplayName": "W",
+                  "description": "Wins",
+                  "abbreviation": "W",
+                  "type": "wins",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "rank",
+                  "displayName": "Rank",
+                  "shortDisplayName": "Rank",
+                  "description": "Rank",
+                  "abbreviation": "R",
+                  "type": "rank",
+                  "value": 3.0,
+                  "displayValue": "3"
+                },
+                {
+                  "id": "0",
+                  "name": "overall",
+                  "abbreviation": "Total",
+                  "displayName": "Overall",
+                  "shortDisplayName": "OVER",
+                  "description": "Overall Record",
+                  "type": "total",
+                  "summary": "0-0-0",
+                  "displayValue": "0-0-0"
+                }
+              ],
+              "logo": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500/irn.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2018-06-05T12:06Z"
+                }
+              ]
+            },
+            {
+              "team": "New Zealand",
+              "link": "https://www.espn.com/soccer/team/_/id/2666/new-zealand",
+              "id": "2666",
+              "uid": "s:600~t:2666",
+              "stats": [
+                {
+                  "name": "gamesPlayed",
+                  "displayName": "Games Played",
+                  "shortDisplayName": "GP",
+                  "description": "Number of Games Played",
+                  "abbreviation": "GP",
+                  "type": "gamesplayed",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "losses",
+                  "displayName": "Losses",
+                  "shortDisplayName": "L",
+                  "description": "Losses",
+                  "abbreviation": "L",
+                  "type": "losses",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "pointDifferential",
+                  "displayName": "Goal Difference",
+                  "shortDisplayName": "GD",
+                  "description": "Goal Difference",
+                  "abbreviation": "GD",
+                  "type": "pointdifferential",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "points",
+                  "displayName": "Points",
+                  "shortDisplayName": "P",
+                  "description": "Points",
+                  "abbreviation": "P",
+                  "type": "points",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "ties",
+                  "displayName": "Draws",
+                  "shortDisplayName": "D",
+                  "description": "Draws",
+                  "abbreviation": "D",
+                  "type": "ties",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "wins",
+                  "displayName": "Wins",
+                  "shortDisplayName": "W",
+                  "description": "Wins",
+                  "abbreviation": "W",
+                  "type": "wins",
+                  "value": 0.0,
+                  "displayValue": "0"
+                },
+                {
+                  "name": "rank",
+                  "displayName": "Rank",
+                  "shortDisplayName": "Rank",
+                  "description": "Rank",
+                  "abbreviation": "R",
+                  "type": "rank",
+                  "value": 4.0,
+                  "displayValue": "4"
+                },
+                {
+                  "id": "0",
+                  "name": "overall",
+                  "abbreviation": "Total",
+                  "displayName": "Overall",
+                  "shortDisplayName": "OVER",
+                  "description": "Overall Record",
+                  "type": "total",
+                  "summary": "0-0-0",
+                  "displayValue": "0-0-0"
+                }
+              ],
+              "logo": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/countries/500/nzl.png",
+                  "width": 500,
+                  "height": 500,
+                  "alt": "",
+                  "rel": [
+                    "full",
+                    "default"
+                  ],
+                  "lastUpdated": "2023-10-25T16:21Z"
+                }
+              ]
+            }
+          ]
+        },
+        "header": "FIFA World Cup Standings",
+        "href": "https://www.espn.com/soccer/table/_/league/fifa.world"
+      }
+    ]
+  }
+}

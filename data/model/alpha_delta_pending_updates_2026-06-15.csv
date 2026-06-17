@@ -1,0 +1,9 @@
+date,match,team,side,actual_goals_for,predicted_lambda_for,alpha_delta_raw,alpha_delta_capped,actual_goals_against,predicted_lambda_against,defense_delta_raw,defense_delta_capped,application_status,reason
+2026-06-15,德国 vs 库拉索,Germany,A,7,2.2372,0.1512,0.08,1,0.8931,0.0111,0.0111,pending_review_not_directly_applied,single-match evidence; use after more samples or in next estimate_model_parameters run
+2026-06-15,德国 vs 库拉索,Curaçao,B,1,0.8931,0.0111,0.0111,7,2.2372,0.1512,0.08,pending_review_not_directly_applied,single-match evidence; use after more samples or in next estimate_model_parameters run
+2026-06-15,瑞典 vs 突尼斯,Sweden,A,5,1.6593,0.1402,0.08,1,0.9301,0.0072,0.0072,pending_review_not_directly_applied,single-match evidence; use after more samples or in next estimate_model_parameters run
+2026-06-15,瑞典 vs 突尼斯,Tunisia,B,1,0.9301,0.0072,0.0072,5,1.6593,0.1402,0.08,pending_review_not_directly_applied,single-match evidence; use after more samples or in next estimate_model_parameters run
+2026-06-15,科特迪瓦 vs 厄瓜多尔,Côte d'Ivoire,A,1,0.9995,0.0001,0.0001,0,1.4854,-0.2068,-0.08,pending_review_not_directly_applied,single-match evidence; use after more samples or in next estimate_model_parameters run
+2026-06-15,科特迪瓦 vs 厄瓜多尔,Ecuador,B,0,1.4854,-0.2068,-0.08,1,0.9995,0.0001,0.0001,pending_review_not_directly_applied,single-match evidence; use after more samples or in next estimate_model_parameters run
+2026-06-15,荷兰 vs 日本,Netherlands,A,2,1.8844,0.0071,0.0071,2,1.5179,0.0321,0.0321,pending_review_not_directly_applied,single-match evidence; use after more samples or in next estimate_model_parameters run
+2026-06-15,荷兰 vs 日本,Japan,B,2,1.5179,0.0321,0.0321,2,1.8844,0.0071,0.0071,pending_review_not_directly_applied,single-match evidence; use after more samples or in next estimate_model_parameters run

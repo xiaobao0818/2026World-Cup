@@ -1,0 +1,5 @@
+date,match,event_id,source_url
+2026-06-14,卡塔尔 vs 瑞士,760420,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760420
+2026-06-14,巴西 vs 摩洛哥,760419,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760419
+2026-06-14,海地 vs 苏格兰,760418,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760418
+2026-06-14,澳大利亚 vs 土耳其,760421,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760421

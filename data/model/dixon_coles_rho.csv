@@ -1,0 +1,8 @@
+parameter,value,description
+rho,0.1,Dixon-Coles low-scoring correlation for forward predictions
+baseline_goals,1.35,World Cup avg goals/team/match
+home_advantage_log,0.22,Home advantage in log-space (~+25% goals)
+min_dc_tau,0.05,Lower bound for Dixon-Coles tau to prevent negative mass
+shrink_k,4.0,Regularization: matches for full weight
+xg_weight,0.65,Blend weight on xG vs actual goals
+lambda_formula,BASELINE * exp(alpha_for + delta_against + location + factor_log),delta is goals/xGA-against log ratio; negative means strong defense

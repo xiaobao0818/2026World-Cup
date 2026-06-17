@@ -1,0 +1,7 @@
+date_beijing,event_id,match,provider,details,over_under,spread,home_moneyline,draw_moneyline,away_moneyline,home_spread_odds,away_spread_odds,over_open_line,over_open_odds,over_close_line,over_close_odds,under_open_line,under_open_odds,under_close_line,under_close_odds,source_url
+2026-06-17,760432,法国 vs 塞内加尔,DraftKings,FRA -1.5,2.5,-1.5,-200,340.0,550,140.0,-180.0,o2.5,-145,o2.5,-150,u2.5,+105,u2.5,+120,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760432
+2026-06-17,760432,法国 vs 塞内加尔,Bet 365,,,,,40/1,,,,,,,,,,,,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760432
+2026-06-17,760430,伊拉克 vs 挪威,DraftKings,NOR -1.5,2.5,1.5,1200,550.0,-425,125.0,-160.0,o2.5,-150,o2.5,-160,u2.5,+105,u2.5,+130,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760430
+2026-06-17,760430,伊拉克 vs 挪威,Bet 365,,,,,50/1,,,,,,,,,,,,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760430
+2026-06-17,760433,阿根廷 vs 阿尔及利亚,DraftKings,ARG -0.5,2.5,-0.5,-185,310.0,550,-200.0,155.0,o2.5,-120,o2.5,+105,u2.5,-115,u2.5,-130,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760433
+2026-06-17,760431,奥地利 vs 约旦,DraftKings,AUT -1.5,2.5,-1.5,-255,380.0,800,115.0,-145.0,o2.5,-165,o2.5,-110,u2.5,+120,u2.5,-110,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760431

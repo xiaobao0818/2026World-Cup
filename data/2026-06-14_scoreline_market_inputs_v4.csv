@@ -1,0 +1,5 @@
+date,match,stage,kickoff_time,venue,team_a_cn,team_b_cn,team_a,team_b,moneyline_a,moneyline_draw,moneyline_b,over_under_line,over_odds,under_odds,spread_team,spread_line,spread_favorite_odds,spread_underdog_odds,spread_display,factor_multiplier_a,factor_multiplier_b,factor_triggers
+2026-06-14,卡塔尔 vs 瑞士,B组第1轮,2026-06-13 12:00 Santa Clara / 2026-06-14 03:00 Beijing,Levi's Stadium,卡塔尔,瑞士,Qatar,Switzerland,1300,600,-475,2.5,-155,125,Switzerland,-1.5,-160,125,瑞士 -1.5,0.95,1.10,卡塔尔开放战效率折扣;瑞士中轴质量加成
+2026-06-14,巴西 vs 摩洛哥,C组第1轮,2026-06-13 18:00 East Rutherford / 2026-06-14 06:00 Beijing,MetLife Stadium,巴西,摩洛哥,Brazil,Morocco,-150,275,450,2.5,115,-145,Brazil,-0.5,-155,125,巴西 -0.5,0.9212,0.9996,Neymar缺席和偏热天气;摩洛哥反击尾部
+2026-06-14,海地 vs 苏格兰,C组第1轮,2026-06-13 21:00 Foxborough / 2026-06-14 09:00 Beijing,Gillette Stadium,海地,苏格兰,Haiti,Scotland,475,360,-190,2.5,-155,125,Scotland,-1.5,145,-185,苏格兰 -1.5,1.0815,1.0282,海地速度和苏格兰防线疑问;Gilmour缺席与苏格兰定位球
+2026-06-14,澳大利亚 vs 土耳其,D组第1轮,2026-06-13 21:00 Vancouver / 2026-06-14 12:00 Beijing,BC Place,澳大利亚,土耳其,Australia,Turkey,425,285,-145,2.5,100,-125,Turkey,-0.5,-150,115,土耳其 -0.5,1.05,0.95,澳大利亚高点定位球;土耳其关键球员首发分歧

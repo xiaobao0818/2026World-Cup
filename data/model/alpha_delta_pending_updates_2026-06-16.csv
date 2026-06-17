@@ -1,0 +1,9 @@
+date,match,team,goals_for,goals_against,lambda_for,lambda_against,old_alpha,old_delta,raw_delta_alpha,raw_delta_delta,applied_delta_alpha,applied_delta_delta,new_alpha,new_delta,note
+2026-06-16,西班牙 vs 佛得角,Spain,0,0,2.0989,1.1981,0.3369,0.0654,-0.2472,-0.1834,-0.08,-0.08,0.2569,-0.0146,v4.9 official-row postmatch alpha/delta capped update
+2026-06-16,西班牙 vs 佛得角,Cape Verde,0,0,1.1981,2.0989,-0.1007,0.0469,-0.1834,-0.2472,-0.08,-0.08,-0.1807,-0.0331,v4.9 official-row postmatch alpha/delta capped update
+2026-06-16,比利时 vs 埃及,Belgium,1,1,1.8648,1.1032,0.1486,-0.1072,-0.0683,-0.01,-0.0683,-0.01,0.0803,-0.1172,v4.9 official-row postmatch alpha/delta capped update
+2026-06-16,比利时 vs 埃及,Egypt,1,1,1.1032,1.8648,-0.1833,0.143,-0.01,-0.0683,-0.01,-0.0683,-0.1933,0.0747,v4.9 official-row postmatch alpha/delta capped update
+2026-06-16,沙特阿拉伯 vs 乌拉圭,Saudi Arabia,1,1,0.7095,1.5865,-0.1978,0.1871,0.0323,-0.0495,0.0323,-0.0495,-0.1655,0.1376,v4.9 official-row postmatch alpha/delta capped update
+2026-06-16,沙特阿拉伯 vs 乌拉圭,Uruguay,1,1,1.5865,0.7095,-0.0456,-0.4753,-0.0495,0.0323,-0.0495,0.0323,-0.0951,-0.443,v4.9 official-row postmatch alpha/delta capped update
+2026-06-16,伊朗 vs 新西兰,Iran,2,2,1.1549,1.4468,-0.1465,0.0434,0.0619,0.0375,0.0619,0.0375,-0.0846,0.0809,v4.9 official-row postmatch alpha/delta capped update
+2026-06-16,伊朗 vs 新西兰,New Zealand,2,2,1.4468,1.1549,0.0,0.0,0.0375,0.0619,0.0375,0.0619,0.0375,0.0619,v4.9 official-row postmatch alpha/delta capped update

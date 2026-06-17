@@ -1,0 +1,8 @@
+match,source,source_url,finding,model_impact,evidence_grade
+加拿大 vs 波黑,ESPN/DraftKings summary API,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760416,"BMO Field, 2026-06-12T19:00Z; DK当前加拿大-120/平+250/波黑+380，开盘加拿大+100/平+220/波黑+240；小2.5从-145到-160。",市场方向继续支持加拿大，但小球更强；维持加拿大胜，主比分1-0。,A-
+加拿大 vs 波黑,Sportsnet / Canadian Press,https://www.sportsnet.ca/fifa-world-cup/article/marsch-davies-out-for-canadas-opener-vs-bosnia-kone-and-bombito-available/,Davies缺席加拿大首战，Koné和Bombito可用。,加拿大胜率-1pp，平局+1pp；左路爆点和大胜概率下调。,A-
+加拿大 vs 波黑,Open-Meteo,https://api.open-meteo.com/,Toronto 15:00约26.6C、湿度41%、降雨0%、风22.0km/h。,天气随机性低，低比分判断不变。,A-
+美国 vs 巴拉圭,ESPN/DraftKings summary API,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760417,"SoFi Stadium, 2026-06-13T01:00Z; DK当前美国+110/平+220/巴拉圭+290，开盘美国+105/平+255/巴拉圭+255；小2.5从-130到-180。",DK对美国更谨慎，平局尾部上调；小球加强。,A-
+美国 vs 巴拉圭,CBS Sports / U.S. Soccer / RotoWire,https://www.cbssports.com/soccer/news/usmnt-vs-paraguay-world-cup-2026-preview-predictions-watch/,美国核心预计可用，Richards状态利好；巴拉圭Enciso被多源列为缺席/不在主要进攻配置。,美国阵容优势保留，但门将/防线稳定性仍是风险。,B+
+美国 vs 巴拉圭,Open-Meteo,https://api.open-meteo.com/,Los Angeles 18:00约20.4C、湿度81%、降雨0%、风17.7km/h；SoFi半封闭降低天气影响。,场地天气支持有序低比分，维持小2.5。,A-
+两场通用,首日赛后模型规则,data/model_iteration_rules_from_completed_matches_2026-06-12.csv,主场热门不自动推大胜；高大低位/定位球独立建模；小球盘口需保留红牌/定位球/替补尾部。,两场主胜仍保留，但让球选让平，大小球选小2.5。,A-

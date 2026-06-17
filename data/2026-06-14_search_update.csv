@@ -1,0 +1,9 @@
+date_beijing,match,event_id,source,source_url,finding,model_impact,evidence_grade
+2026-06-14,卡塔尔 vs 瑞士,760420,ESPN/DraftKings summary API,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760420,"DK去水约 6.9% / 13.7% / 79.4%；瑞士ML -475，瑞士-1.5，大小2.5大球-175；场地 Levi's Stadium，Santa Clara, California",赔率作为市场基线，结合6月13日赛后模型规则修正比分、让球和大小球。,A-
+2026-06-14,卡塔尔 vs 瑞士,760420,Open-Meteo,https://api.open-meteo.com/,22.0°C，湿度55%，降雨0%，风速9.4km/h,天气进入节奏、体能和大小球修正。,A-
+2026-06-14,巴西 vs 摩洛哥,760419,ESPN/DraftKings summary API,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760419,"DK去水约 56.7% / 25.9% / 17.4%；巴西ML -145，巴西-0.5，小2.5 -150；场地 MetLife Stadium，East Rutherford, New Jersey",赔率作为市场基线，结合6月13日赛后模型规则修正比分、让球和大小球。,A-
+2026-06-14,巴西 vs 摩洛哥,760419,Open-Meteo,https://api.open-meteo.com/,31.9°C，湿度26%，降雨0%，风速13.9km/h,天气进入节奏、体能和大小球修正。,A-
+2026-06-14,海地 vs 苏格兰,760418,ESPN/DraftKings summary API,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760418,"DK去水约 16.0% / 21.8% / 62.2%；苏格兰ML -185，苏格兰-1.5但让胜高赔，大2.5 -150；场地 Gillette Stadium，Foxborough, Massachusetts",赔率作为市场基线，结合6月13日赛后模型规则修正比分、让球和大小球。,A-
+2026-06-14,海地 vs 苏格兰,760418,Open-Meteo,https://api.open-meteo.com/,23.9°C，湿度36%，降雨0%，风速8.9km/h,天气进入节奏、体能和大小球修正。,A-
+2026-06-14,澳大利亚 vs 土耳其,760421,ESPN/DraftKings summary API,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760421,"DK去水约 19.1% / 25.1% / 55.7%；土耳其ML -140，土耳其-0.5，小2.5 -125；场地 BC Place，Vancouver, Canada",赔率作为市场基线，结合6月13日赛后模型规则修正比分、让球和大小球。,A-
+2026-06-14,澳大利亚 vs 土耳其,760421,Open-Meteo,https://api.open-meteo.com/,21.0°C，湿度48%，降雨1%，风速10.3km/h；BC Place顶棚降低天气影响,天气进入节奏、体能和大小球修正。,A-

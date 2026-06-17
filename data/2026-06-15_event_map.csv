@@ -1,0 +1,5 @@
+date,match,event_id,source_url
+2026-06-15,德国 vs 库拉索,760422,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760422
+2026-06-15,荷兰 vs 日本,760425,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760425
+2026-06-15,科特迪瓦 vs 厄瓜多尔,760423,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760423
+2026-06-15,瑞典 vs 突尼斯,760424,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760424

@@ -1,0 +1,35 @@
+beijing_date,match_count,first_kickoff,last_kickoff,matches
+2026-06-12,2,03:00,10:00,Mexico vs South Africa | South Korea vs Czechia
+2026-06-13,2,03:00,09:00,Canada vs Bosnia-Herzegovina | United States vs Paraguay
+2026-06-14,4,03:00,12:00,Qatar vs Switzerland | Brazil vs Morocco | Haiti vs Scotland | Australia vs Türkiye
+2026-06-15,4,01:00,10:00,Germany vs Curaçao | Netherlands vs Japan | Ivory Coast vs Ecuador | Sweden vs Tunisia
+2026-06-16,4,00:00,09:00,Spain vs Cape Verde | Belgium vs Egypt | Saudi Arabia vs Uruguay | Iran vs New Zealand
+2026-06-17,4,03:00,12:00,France vs Senegal | Iraq vs Norway | Argentina vs Algeria | Austria vs Jordan
+2026-06-18,4,01:00,10:00,Portugal vs Congo DR | England vs Croatia | Ghana vs Panama | Uzbekistan vs Colombia
+2026-06-19,4,00:00,09:00,Czechia vs South Africa | Switzerland vs Bosnia-Herzegovina | Canada vs Qatar | Mexico vs South Korea
+2026-06-20,4,03:00,11:00,United States vs Australia | Scotland vs Morocco | Brazil vs Haiti | Türkiye vs Paraguay
+2026-06-21,4,01:00,12:00,Netherlands vs Sweden | Germany vs Ivory Coast | Ecuador vs Curaçao | Tunisia vs Japan
+2026-06-22,4,00:00,09:00,Spain vs Saudi Arabia | Belgium vs Iran | Uruguay vs Cape Verde | New Zealand vs Egypt
+2026-06-23,4,01:00,11:00,Argentina vs Austria | France vs Iraq | Norway vs Senegal | Jordan vs Algeria
+2026-06-24,4,01:00,10:00,Portugal vs Uzbekistan | England vs Ghana | Panama vs Croatia | Colombia vs Congo DR
+2026-06-25,6,03:00,09:00,Bosnia-Herzegovina vs Qatar | Switzerland vs Canada | Morocco vs Haiti | Scotland vs Brazil | South Africa vs South Korea | Czechia vs Mexico
+2026-06-26,6,04:00,10:00,Ecuador vs Germany | Curaçao vs Ivory Coast | Japan vs Sweden | Tunisia vs Netherlands | Paraguay vs Australia | Türkiye vs United States
+2026-06-27,6,03:00,11:00,Senegal vs Iraq | Norway vs France | Cape Verde vs Saudi Arabia | Uruguay vs Spain | Egypt vs Iran | New Zealand vs Belgium
+2026-06-28,6,05:00,10:00,Croatia vs Ghana | Panama vs England | Colombia vs Portugal | Congo DR vs Uzbekistan | Jordan vs Argentina | Algeria vs Austria
+2026-06-29,1,03:00,03:00,Group A 2nd Place vs Group B 2nd Place
+2026-06-30,3,01:00,09:00,Group C Winner vs Group F 2nd Place | Group E Winner vs Third Place Group A/B/C/D/F | Group F Winner vs Group C 2nd Place
+2026-07-01,3,01:00,09:00,Group E 2nd Place vs Group I 2nd Place | Group I Winner vs Third Place Group C/D/F/G/H | Group A Winner vs Third Place Group C/E/F/H/I
+2026-07-02,3,00:00,08:00,Group L Winner vs Third Place Group E/H/I/J/K | Group G Winner vs Third Place Group A/E/H/I/J | Group D Winner vs Third Place Group B/E/F/I/J
+2026-07-03,3,03:00,11:00,Group H Winner vs Group J 2nd Place | Group K 2nd Place vs Group L 2nd Place | Group B Winner vs Third Place Group E/F/G/I/J
+2026-07-04,3,02:00,09:30,Group D 2nd Place vs Group G 2nd Place | Group J Winner vs Group H 2nd Place | Group K Winner vs Third Place Group D/E/I/J/L
+2026-07-05,2,01:00,05:00,Round of 32 1 Winner vs Round of 32 3 Winner | Round of 32 2 Winner vs Round of 32 5 Winner
+2026-07-06,2,04:00,08:00,Round of 32 4 Winner vs Round of 32 6 Winner | Round of 32 7 Winner vs Round of 32 8 Winner
+2026-07-07,2,03:00,08:00,Round of 32 11 Winner vs Round of 32 12 Winner | Round of 32 9 Winner vs Round of 32 10 Winner
+2026-07-08,2,00:00,04:00,Round of 32 14 Winner vs Round of 32 16 Winner | Round of 32 13 Winner vs Round of 32 15 Winner
+2026-07-10,1,04:00,04:00,Round of 16 1 Winner vs Round of 16 2 Winner
+2026-07-11,1,03:00,03:00,Round of 16 5 Winner vs Round of 16 6 Winner
+2026-07-12,2,05:00,09:00,Round of 16 3 Winner vs Round of 16 4 Winner | Round of 16 7 Winner vs Round of 16 8 Winner
+2026-07-15,1,03:00,03:00,Quarterfinal 1 Winner vs Quarterfinal 2 Winner
+2026-07-16,1,03:00,03:00,Quarterfinal 3 Winner vs Quarterfinal 4 Winner
+2026-07-19,1,05:00,05:00,Semifinal 1 Loser vs Semifinal 2 Loser
+2026-07-20,1,03:00,03:00,Semifinal 1 Winner vs Semifinal 2 Winner

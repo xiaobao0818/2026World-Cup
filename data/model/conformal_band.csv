@@ -1,0 +1,4 @@
+confidence_pct,nonconformity_threshold,prediction_set_min_probability,interpretation,n_validation_matches,validation_source
+80,0.8029,0.1971,Include outcomes with model probability >= 20% for 80% conformal coverage,64,temporal_2018_train_2022_test
+90,0.8265,0.1735,Include outcomes with model probability >= 17% for 90% conformal coverage,64,temporal_2018_train_2022_test
+95,0.8273,0.1727,Include outcomes with model probability >= 17% for 95% conformal coverage,64,temporal_2018_train_2022_test

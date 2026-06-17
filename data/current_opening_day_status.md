@@ -1,13 +1,13 @@
 # 当前首日预测状态
 
-更新时间：2026-06-10，Asia/Shanghai。
+更新时间：2026-06-12，Asia/Shanghai。
 
 ## 当前有效预测
 
 | 比赛 | 当前版本 | 胜平负概率 | 预测比分 | 报告 |
 | --- | --- | --- | --- | --- |
-| 墨西哥 vs 南非 | 赛前全数据v3 | 66% / 22% / 12% | 1-0 | `reports/2026-06-10_首日全数据重算预测_v3.md` |
-| 韩国 vs 捷克 | 赛前全数据v3 | 39% / 29% / 32% | 1-1 | `reports/2026-06-10_首日全数据重算预测_v3.md` |
+| 墨西哥 vs 南非 | 首发后v4 | 64% / 23% / 13% | 1-0 | `reports/2026-06-12_墨西哥_vs_南非_首发后修正.md` |
+| 韩国 vs 捷克 | 首发后v4 | 38% / 30% / 32% | 1-1 | `reports/2026-06-12_韩国_vs_捷克_首发后修正.md` |
 
 ## 已确认可用数据
 
@@ -38,6 +38,7 @@
 - 首日24名关键球员公开统计摘要：`data/opening_day_key_player_public_stats_2026-06-10.csv`。
 - 2018/2022两届世界杯历史事件基线：StatsBomb Open Data 派生的比赛索引、球队单场、球队赛事、球员单场汇总。
 - 48队国家经济背景快照：`data/world_cup_2026_country_macro_worldbank_latest.csv`。
+- 韩国 vs 捷克首发后修正：`data/south_korea_czechia_lineup_update_2026-06-12.csv`、`data/south_korea_czechia_live_prediction_v4_2026-06-12.csv`、`reports/2026-06-12_韩国_vs_捷克_首发后修正.md`。
 
 ## 尚需临场更新
 
@@ -54,7 +55,7 @@
 ## 下一条 Codex 指令
 
 ```text
-运行世界杯首发后修正任务，比赛=墨西哥 vs 南非。
+运行世界杯赛后采集任务，比赛=墨西哥 vs 南非；随后运行首发后/赛后滚动修正任务，比赛=韩国 vs 捷克。
 请读取 /Users/zhangxiaobao/Desktop/世界杯/data/current_opening_day_status.md、
 /Users/zhangxiaobao/Desktop/世界杯/reports/2026-06-10_开赛首日赛前预测.md、
 /Users/zhangxiaobao/Desktop/世界杯/reports/2026-06-10_首日全数据重算预测_v3.md、

@@ -1,0 +1,4 @@
+confidence_pct,nonconformity_threshold,prediction_set_min_probability,interpretation,n_validation_matches,validation_source
+80,0.7777,0.2223,"Rolling 2026 latest-official check only; n=16, do not replace historical baseline until sample stabilizes",16,2026_completed_latest_official_rows_through_2026-06-16
+90,0.8162,0.1838,"Rolling 2026 latest-official check only; n=16, do not replace historical baseline until sample stabilizes",16,2026_completed_latest_official_rows_through_2026-06-16
+95,0.87,0.13,"Rolling 2026 latest-official check only; n=16, do not replace historical baseline until sample stabilizes",16,2026_completed_latest_official_rows_through_2026-06-16

@@ -1,0 +1,129 @@
+validation_type,train_seasons,test_season,rho,season,match_id,stage,home,away,home_score,away_score,lam_h,lam_a,prob_h,prob_d,prob_a,brier,direction_hit
+leave_one_tournament_out,2022,2018,-0.05,2018,7525,Group Stage,Russia,Saudi Arabia,5,0,2.078,1.233,0.5635,0.2193,0.2172,0.0953,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7578,Group Stage,Egypt,Uruguay,0,1,1.251,1.102,0.3903,0.292,0.3176,0.2344,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7577,Group Stage,Morocco,Iran,0,1,1.608,1.157,0.4725,0.259,0.2685,0.2751,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7576,Group Stage,Portugal,Spain,3,3,1.885,1.483,0.467,0.2328,0.3003,0.299,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7530,Group Stage,France,Australia,2,1,2.468,0.995,0.692,0.1785,0.1296,0.0478,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7531,Group Stage,Argentina,Iceland,1,1,2.666,1.473,0.6257,0.1811,0.1932,0.3664,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7532,Group Stage,Peru,Denmark,0,1,1.778,0.932,0.5674,0.2429,0.1897,0.3458,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7529,Group Stage,Croatia,Nigeria,2,0,1.801,1.404,0.4645,0.2396,0.2958,0.1439,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7535,Group Stage,Costa Rica,Serbia,0,1,1.571,1.837,0.328,0.2338,0.4382,0.1593,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7534,Group Stage,Germany,Mexico,0,1,1.836,1.083,0.5444,0.2388,0.2167,0.3223,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7533,Group Stage,Brazil,Switzerland,1,1,2.483,1.076,0.6769,0.181,0.1421,0.383,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7538,Group Stage,Sweden,South Korea,1,0,1.939,1.199,0.5411,0.2304,0.2284,0.1053,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7536,Group Stage,Belgium,Panama,3,0,1.467,1.03,0.4658,0.2749,0.2594,0.1427,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7537,Group Stage,Tunisia,England,1,2,0.912,1.233,0.2669,0.3039,0.4293,0.1631,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7541,Group Stage,Colombia,Japan,1,2,2.126,1.279,0.5632,0.2161,0.2207,0.3237,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7539,Group Stage,Poland,Senegal,1,2,1.424,1.315,0.3911,0.2677,0.3412,0.2196,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7540,Group Stage,Russia,Egypt,3,1,1.672,1.215,0.475,0.2526,0.2724,0.1379,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7542,Group Stage,Portugal,Morocco,1,0,1.716,1.089,0.5147,0.2501,0.2352,0.1178,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7544,Group Stage,Uruguay,Saudi Arabia,1,0,1.707,1.018,0.5294,0.251,0.2196,0.1109,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7543,Group Stage,Iran,Spain,0,1,1.584,1.757,0.3449,0.2377,0.4174,0.1716,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7547,Group Stage,Denmark,Australia,1,1,1.457,0.829,0.5131,0.2792,0.2077,0.2753,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7546,Group Stage,France,Peru,1,0,1.968,1.713,0.4392,0.2236,0.3372,0.1594,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7545,Group Stage,Argentina,Croatia,0,3,3.08,1.587,0.6712,0.1587,0.1701,0.3881,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7548,Group Stage,Brazil,Costa Rica,2,0,3.203,0.748,0.8412,0.1067,0.0521,0.0131,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7549,Group Stage,Nigeria,Iceland,2,0,1.514,1.342,0.4084,0.2606,0.331,0.1758,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7550,Group Stage,Serbia,Switzerland,1,2,1.774,1.812,0.378,0.2287,0.3933,0.1878,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7552,Group Stage,Belgium,Tunisia,5,2,1.033,0.915,0.3683,0.3262,0.3056,0.1996,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7553,Group Stage,South Korea,Mexico,1,2,1.231,1.251,0.3532,0.284,0.3628,0.2038,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7551,Group Stage,Germany,Sweden,2,1,2.228,1.347,0.5693,0.2092,0.2215,0.0928,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7554,Group Stage,England,Panama,6,1,2.181,0.824,0.6793,0.1965,0.1241,0.0523,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7556,Group Stage,Japan,Senegal,2,2,1.804,1.354,0.4757,0.2403,0.284,0.2947,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7555,Group Stage,Poland,Colombia,0,3,1.258,1.656,0.2854,0.253,0.4616,0.1451,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7558,Group Stage,Uruguay,Russia,3,0,1.47,1.187,0.4307,0.2698,0.2995,0.1622,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7559,Group Stage,Saudi Arabia,Egypt,2,1,1.435,1.411,0.3743,0.2622,0.3635,0.1975,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7557,Group Stage,Iran,Portugal,1,1,1.515,1.714,0.3366,0.2422,0.4212,0.2883,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7560,Group Stage,Spain,Morocco,2,2,1.759,1.139,0.5134,0.246,0.2407,0.2967,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7562,Group Stage,Australia,Peru,0,2,0.97,1.68,0.2117,0.2536,0.5347,0.1085,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7563,Group Stage,Denmark,France,0,0,1.485,1.682,0.3354,0.245,0.4197,0.2862,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7561,Group Stage,Iceland,Croatia,1,2,2.068,1.548,0.4937,0.2206,0.2856,0.2676,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7564,Group Stage,Nigeria,Argentina,1,2,1.553,1.998,0.2975,0.2248,0.4777,0.1373,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7566,Group Stage,Mexico,Sweden,0,3,1.439,1.184,0.4231,0.2724,0.3045,0.2456,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7567,Group Stage,South Korea,Germany,2,0,1.401,1.937,0.2737,0.2304,0.4959,0.2755,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7565,Group Stage,Serbia,Brazil,0,2,1.263,2.388,0.1856,0.1953,0.6191,0.0726,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7568,Group Stage,Switzerland,Costa Rica,2,2,2.43,1.051,0.6728,0.1844,0.1428,0.3794,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7572,Group Stage,Japan,Poland,0,1,1.97,1.286,0.5284,0.2283,0.2433,0.3013,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7571,Group Stage,Senegal,Colombia,0,1,1.325,1.516,0.3265,0.2611,0.4124,0.1734,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7569,Group Stage,Panama,Tunisia,1,2,0.997,1.008,0.3362,0.3216,0.3422,0.2164,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7570,Group Stage,England,Belgium,0,1,1.979,0.855,0.6314,0.2191,0.1494,0.3901,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7580,Round of 16,France,Argentina,4,3,2.392,2.308,0.4176,0.1949,0.3875,0.1758,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7579,Round of 16,Uruguay,Portugal,2,1,1.321,1.33,0.3611,0.2733,0.3656,0.2055,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7582,Round of 16,Spain,Russia,1,1,2.058,1.35,0.5334,0.2218,0.2448,0.3166,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7581,Round of 16,Croatia,Denmark,1,1,1.733,1.277,0.476,0.2468,0.2773,0.2903,0
+leave_one_tournament_out,2022,2018,-0.05,2018,7583,Round of 16,Brazil,Mexico,2,0,1.916,0.877,0.6123,0.2267,0.161,0.0759,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7584,Round of 16,Belgium,Japan,3,2,1.561,1.388,0.4104,0.2557,0.3338,0.1748,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7586,Round of 16,Sweden,Switzerland,1,0,1.912,1.416,0.4872,0.232,0.2808,0.1319,1
+leave_one_tournament_out,2022,2018,-0.05,2018,7585,Round of 16,Colombia,England,1,1,1.45,1.463,0.3677,0.2587,0.3737,0.2748,0
+leave_one_tournament_out,2022,2018,-0.05,2018,8649,Quarter-finals,Uruguay,France,0,2,1.586,1.547,0.3846,0.2478,0.3676,0.2031,0
+leave_one_tournament_out,2022,2018,-0.05,2018,8650,Quarter-finals,Brazil,Belgium,1,2,2.128,0.886,0.6543,0.2049,0.1408,0.4028,0
+leave_one_tournament_out,2022,2018,-0.05,2018,8651,Quarter-finals,Sweden,England,0,2,1.311,1.734,0.2853,0.2461,0.4687,0.1414,1
+leave_one_tournament_out,2022,2018,-0.05,2018,8652,Quarter-finals,Russia,Croatia,2,2,2.068,1.548,0.4937,0.2206,0.2856,0.3109,0
+leave_one_tournament_out,2022,2018,-0.05,2018,8655,Semi-finals,France,Belgium,1,0,2.136,1.258,0.57,0.215,0.215,0.0924,1
+leave_one_tournament_out,2022,2018,-0.05,2018,8656,Semi-finals,Croatia,England,2,1,1.413,2.004,0.2663,0.2257,0.508,0.2824,0
+leave_one_tournament_out,2022,2018,-0.05,2018,8657,3rd Place Final,Belgium,England,2,0,1.065,1.588,0.2487,0.2624,0.4889,0.2908,0
+leave_one_tournament_out,2022,2018,-0.05,2018,8658,Final,France,Croatia,4,2,2.695,1.67,0.5918,0.1835,0.2247,0.0836,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857286,Group Stage,Qatar,Ecuador,0,2,1.271,1.494,0.3466,0.205,0.4484,0.1555,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857271,Group Stage,England,Iran,6,2,2.148,1.174,0.6141,0.167,0.2189,0.0749,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857285,Group Stage,Senegal,Netherlands,0,2,1.662,1.283,0.4856,0.1959,0.3184,0.2463,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857282,Group Stage,United States,Wales,1,1,1.393,1.857,0.3094,0.1859,0.5047,0.3378,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857300,Group Stage,Argentina,Saudi Arabia,1,2,1.907,1.284,0.54,0.1828,0.2772,0.2825,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857254,Group Stage,Denmark,Tunisia,0,0,2.33,1.693,0.536,0.1694,0.2946,0.3546,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857265,Group Stage,Mexico,Poland,0,0,1.526,1.407,0.4264,0.2,0.3737,0.3205,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857279,Group Stage,France,Australia,4,1,1.731,0.923,0.5867,0.1915,0.2217,0.0856,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857277,Group Stage,Morocco,Croatia,0,0,1.832,2.018,0.3741,0.1792,0.4468,0.3378,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857284,Group Stage,Germany,Japan,1,2,2.027,1.288,0.564,0.1764,0.2595,0.2992,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857291,Group Stage,Spain,Costa Rica,7,0,2.698,1.183,0.7068,0.1358,0.1574,0.0431,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857268,Group Stage,Belgium,Canada,1,0,2.694,1.001,0.7443,0.1265,0.1291,0.0327,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857290,Group Stage,Switzerland,Cameroon,1,0,1.584,1.252,0.4742,0.2006,0.3253,0.1409,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857287,Group Stage,Uruguay,South Korea,0,0,1.972,0.696,0.6938,0.1647,0.1415,0.3997,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857298,Group Stage,Portugal,Ghana,3,2,1.768,1.268,0.5133,0.1903,0.2964,0.1203,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857258,Group Stage,Brazil,Serbia,2,0,2.107,0.752,0.7055,0.1549,0.1396,0.0434,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857273,Group Stage,Wales,Iran,0,2,1.796,1.108,0.5564,0.1882,0.2554,0.2998,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857301,Group Stage,Qatar,Senegal,1,3,1.29,1.38,0.374,0.2103,0.4157,0.1752,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857274,Group Stage,Netherlands,Ecuador,1,1,1.575,1.445,0.43,0.1971,0.3729,0.3228,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857272,Group Stage,England,United States,0,0,2.768,1.184,0.7172,0.1321,0.1507,0.4301,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857288,Group Stage,Tunisia,Australia,0,1,1.758,1.696,0.4196,0.1867,0.3937,0.1928,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857297,Group Stage,Poland,Saudi Arabia,2,0,1.574,1.146,0.4961,0.2028,0.3011,0.1285,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857266,Group Stage,France,Denmark,2,1,2.077,1.018,0.6366,0.1669,0.1965,0.0662,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857289,Group Stage,Argentina,Mexico,2,0,2.124,1.371,0.5649,0.1729,0.2622,0.096,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857295,Group Stage,Japan,Costa Rica,0,1,1.947,1.167,0.5752,0.1791,0.2457,0.3106,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857283,Group Stage,Belgium,Morocco,0,2,2.164,1.087,0.6371,0.1633,0.1995,0.3578,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857281,Group Stage,Croatia,Canada,4,1,3.131,1.355,0.7342,0.1227,0.1431,0.0354,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857263,Group Stage,Spain,Germany,1,1,2.224,1.65,0.5248,0.1727,0.3025,0.3505,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857259,Group Stage,Cameroon,Serbia,3,3,1.515,1.33,0.4405,0.2024,0.357,0.3192,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857299,Group Stage,South Korea,Ghana,2,3,1.579,1.419,0.4364,0.1975,0.3661,0.2105,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857269,Group Stage,Brazil,Switzerland,1,0,2.17,0.719,0.7246,0.1481,0.1273,0.038,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857270,Group Stage,Portugal,Uruguay,2,0,0.971,1.414,0.2841,0.2186,0.4973,0.2692,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857294,Group Stage,Netherlands,Qatar,2,0,1.94,1.214,0.5628,0.1802,0.257,0.0965,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857267,Group Stage,Ecuador,Senegal,1,2,1.534,1.12,0.4925,0.2059,0.3016,0.2576,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857278,Group Stage,Iran,United States,0,1,1.703,1.07,0.5447,0.1944,0.2609,0.2936,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857261,Group Stage,Wales,England,0,3,1.987,1.801,0.4466,0.1801,0.3733,0.2082,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857275,Group Stage,Tunisia,France,1,0,1.371,1.99,0.2829,0.1794,0.5377,0.2785,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857257,Group Stage,Australia,Denmark,1,0,1.77,1.305,0.5051,0.1902,0.3047,0.1247,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857260,Group Stage,Saudi Arabia,Mexico,1,2,1.73,1.332,0.4903,0.192,0.3177,0.2476,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857264,Group Stage,Poland,Argentina,0,2,1.621,1.407,0.4486,0.1961,0.3553,0.2184,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857276,Group Stage,Canada,Morocco,1,2,1.379,1.496,0.3729,0.202,0.4251,0.1701,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857296,Group Stage,Croatia,Belgium,0,0,2.274,2.125,0.441,0.1727,0.3862,0.3427,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857255,Group Stage,Japan,Spain,2,1,1.888,2.07,0.3758,0.1777,0.4465,0.2068,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857292,Group Stage,Costa Rica,Germany,2,4,1.254,1.701,0.3047,0.194,0.5013,0.1264,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857293,Group Stage,Ghana,Uruguay,0,2,0.921,1.5,0.2561,0.212,0.5319,0.1099,1
+leave_one_tournament_out,2018,2022,0.2,2022,3857262,Group Stage,South Korea,Portugal,2,1,1.489,1.498,0.3987,0.1986,0.4027,0.1877,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857256,Group Stage,Serbia,Switzerland,2,3,1.543,1.149,0.4878,0.2048,0.3074,0.2532,0
+leave_one_tournament_out,2018,2022,0.2,2022,3857280,Group Stage,Cameroon,Brazil,1,0,0.948,1.87,0.2083,0.1805,0.6112,0.3443,0
+leave_one_tournament_out,2018,2022,0.2,2022,3869117,Round of 16,Netherlands,United States,3,1,2.314,1.118,0.6577,0.155,0.1873,0.0588,1
+leave_one_tournament_out,2018,2022,0.2,2022,3869151,Round of 16,Argentina,Australia,2,1,1.657,1.403,0.458,0.1946,0.3474,0.1508,1
+leave_one_tournament_out,2018,2022,0.2,2022,3869152,Round of 16,France,Poland,3,1,1.832,0.856,0.6256,0.1819,0.1925,0.0701,1
+leave_one_tournament_out,2018,2022,0.2,2022,3869118,Round of 16,England,Senegal,3,0,1.912,1.413,0.5122,0.1834,0.3044,0.1214,1
+leave_one_tournament_out,2018,2022,0.2,2022,3869219,Round of 16,Japan,Croatia,1,1,2.051,2.242,0.3777,0.1735,0.4488,0.3424,0
+leave_one_tournament_out,2018,2022,0.2,2022,3869253,Round of 16,Brazil,South Korea,4,1,2.459,0.717,0.771,0.1256,0.1034,0.0263,1
+leave_one_tournament_out,2018,2022,0.2,2022,3869220,Round of 16,Morocco,Spain,0,0,1.686,1.863,0.372,0.1842,0.4439,0.3337,0
+leave_one_tournament_out,2018,2022,0.2,2022,3869254,Round of 16,Portugal,Switzerland,6,1,1.647,1.198,0.5014,0.1976,0.301,0.1261,1
+leave_one_tournament_out,2018,2022,0.2,2022,3869420,Quarter-finals,Croatia,Brazil,1,1,1.506,2.162,0.2837,0.1733,0.543,0.3529,0
+leave_one_tournament_out,2018,2022,0.2,2022,3869321,Quarter-finals,Netherlands,Argentina,2,2,2.088,1.415,0.548,0.1753,0.2767,0.3523,0
+leave_one_tournament_out,2018,2022,0.2,2022,3869486,Quarter-finals,Morocco,Portugal,1,0,1.494,1.34,0.433,0.2031,0.3638,0.165,1
+leave_one_tournament_out,2018,2022,0.2,2022,3869354,Quarter-finals,England,France,1,2,1.644,1.566,0.4206,0.1921,0.3873,0.1964,0
+leave_one_tournament_out,2018,2022,0.2,2022,3869519,Semi-finals,Argentina,Croatia,3,0,2.138,2.268,0.3898,0.1728,0.4374,0.1978,0
+leave_one_tournament_out,2018,2022,0.2,2022,3869552,Semi-finals,France,Morocco,2,0,1.825,0.889,0.6161,0.1831,0.2008,0.0737,1
+leave_one_tournament_out,2018,2022,0.2,2022,3869684,3rd Place Final,Croatia,Morocco,2,1,2.514,1.47,0.6161,0.1567,0.2272,0.0745,1
+leave_one_tournament_out,2018,2022,0.2,2022,3869685,Final,Argentina,France,3,3,1.293,1.646,0.3235,0.1966,0.4798,0.3268,0

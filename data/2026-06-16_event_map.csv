@@ -1,0 +1,5 @@
+date,match,event_id,source_url
+2026-06-16,西班牙 vs 佛得角,760428,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760428
+2026-06-16,比利时 vs 埃及,760426,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760426
+2026-06-16,沙特阿拉伯 vs 乌拉圭,760429,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760429
+2026-06-16,伊朗 vs 新西兰,760427,https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/summary?event=760427

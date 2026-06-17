@@ -1,0 +1,8 @@
+parameter,value,description
+brier_model,0.2337,"Recent 2026 completed-match Brier from latest official rows, Beijing 2026-06-17 recent four only; WDL picks all hit but exact scores missed"
+brier_market_est,0.1421,"Recent closing-market Brier from latest official rows, Beijing 2026-06-17 recent four only; market probabilities sharper on four favorite wins"
+w_model,0.4771,"Bayesian/softmax fusion weight recalculated after 4 completed Beijing-date matches; lower model weight modestly, do not use it to veto scoreline tails"
+w_market,0.5229,Complementary market weight after 2026-06-17; market stronger on 1X2 in this four-match sample
+update_cadence,4,Matches between weight recalculation
+validation_source,2026_completed_latest_official_rows_2026-06-17_beijing,Latest rolling update; long-term temporal validation remains in model_validation_summary.csv
+n_validation_matches,4,Recent completed matches used for this rolling weight update

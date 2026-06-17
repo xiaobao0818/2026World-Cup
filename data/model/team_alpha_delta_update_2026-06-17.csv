@@ -1,0 +1,9 @@
+date,match,team,actual_goals,actual_conceded,lambda_for,lambda_against,alpha_before,alpha_after,delta_before,delta_after,net_strength_after,update_rule
+2026-06-17,法国 vs 塞内加尔,France,3,1,1.5869,1.1765,0.2463,0.3239,-0.0855,-0.1022,0.426,alpha/delta EMA 0.15 from self_evolution_guide
+2026-06-17,法国 vs 塞内加尔,Senegal,1,3,1.1765,1.5869,-0.0816,-0.0983,-0.1044,-0.0268,-0.0714,alpha/delta EMA 0.15 from self_evolution_guide
+2026-06-17,伊拉克 vs 挪威,Iraq,1,4,1.094,1.7913,-0.2136,-0.2227,0.1047,0.2059,-0.4287,alpha/delta EMA 0.15 from self_evolution_guide
+2026-06-17,伊拉克 vs 挪威,Norway,4,1,1.7913,1.094,0.0874,0.1886,0.039,0.0299,0.1588,alpha/delta EMA 0.15 from self_evolution_guide
+2026-06-17,阿根廷 vs 阿尔及利亚,Argentina,3,0,2.0913,1.3785,0.371,0.4161,0.1018,-0.0967,0.5128,alpha/delta EMA 0.15 from self_evolution_guide
+2026-06-17,阿根廷 vs 阿尔及利亚,Algeria,0,3,1.3785,2.0913,-0.1007,-0.2992,0.0469,0.092,-0.3912,alpha/delta EMA 0.15 from self_evolution_guide
+2026-06-17,奥地利 vs 约旦,Austria,3,1,1.6768,1.1337,0.0874,0.1586,0.039,0.0262,0.1324,alpha/delta EMA 0.15 from self_evolution_guide
+2026-06-17,奥地利 vs 约旦,Jordan,1,3,1.1337,1.6768,-0.2136,-0.2264,0.1047,0.1759,-0.4023,alpha/delta EMA 0.15 from self_evolution_guide

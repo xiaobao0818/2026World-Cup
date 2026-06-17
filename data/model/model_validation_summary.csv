@@ -1,0 +1,7 @@
+metric,value,description
+blocked_brier,0.2103,Leave-one-tournament-out Brier
+blocked_direction_hit_rate,0.4844,Leave-one-tournament-out 1X2 hit rate
+temporal_brier,0.208,"2018 train, 2022 test Brier"
+temporal_direction_hit_rate,0.4375,"2018 train, 2022 test 1X2 hit rate"
+in_sample_brier,0.1956,Diagnostics only; do not quote as validation
+in_sample_direction_hit_rate,0.4922,Diagnostics only; do not quote as validation

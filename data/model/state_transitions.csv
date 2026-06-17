@@ -1,0 +1,7 @@
+trigger,lam_leading_mul,lam_trailing_mul,lam_trailing_response,lam_leading_concede,description
+goal_0_15,0.88,1.18,1.12,0.9,0-15'进球
+goal_16_30,0.9,1.15,1.1,0.92,16-30'进球
+goal_31_60,0.92,1.12,1.08,0.94,31-60'进球
+goal_61_75,0.94,1.08,1.05,0.96,61-75'进球
+goal_76_plus,0.96,1.04,1.02,0.98,76'+进球
+red_card_10_men,0.65,1.2,0.65,1.2,一方红牌

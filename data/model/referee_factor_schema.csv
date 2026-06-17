@@ -1,0 +1,19 @@
+field,required_when,meaning,neutral_value,model_effect,cap_or_baseline
+referee_name,referee known,裁判姓名,,reporting only,
+referee_status,always,"official_confirmed / reported / proxy_profile / unknown",unknown,unknown keeps all referee multipliers neutral,
+referee_source,referee known,裁判任命和画像来源,,reporting only,
+referee_yellow_cards_per_match,referee known if available,裁判近2-4年场均黄牌,4.2,drives strictness index,baseline 4.2
+referee_red_cards_per_match,referee known if available,裁判近2-4年场均红牌,0.20,drives red-card scenario tail,baseline 0.20
+referee_penalties_per_match,referee known if available,裁判近2-4年场均点球,0.25,drives total-goal multiplier,baseline 0.25
+referee_fouls_per_match,referee known if available,裁判近2-4年场均犯规,25.0,secondary strictness input,baseline 25.0
+referee_strictness_index,optional override,严格度指数,1.0,"tempo down, set-piece/card tail up",0.75-1.35
+referee_penalty_index,optional override,点球倾向指数,1.0,total goals and BTTS slight up/down,0.60-1.60
+referee_red_card_index,optional override,红牌倾向指数,1.0,red-card scenario tail up/down,0.50-1.80
+referee_tempo_multiplier,optional override,吹罚节奏乘数,1.0,total-goal tempo adjustment,0.970-1.018
+team_a_discipline_risk,referee known,球队A纪律风险指数,1.0,strict referee shifts small lambda share away from higher-risk team,usually 0.85-1.20
+team_b_discipline_risk,referee known,球队B纪律风险指数,1.0,strict referee shifts small lambda share away from higher-risk team,usually 0.85-1.20
+referee_goal_multiplier,output,裁判对总进球环境的综合乘数,1.0,auditable output,0.965-1.045
+referee_tail_multiplier,output,裁判对红牌/极端比分尾部的情景乘数,1.0,auditable output,0.85-1.25
+referee_lam_multiplier_a,output,裁判对A队lambda的最终乘数,1.0,auditable output,0.94-1.06
+referee_lam_multiplier_b,output,裁判对B队lambda的最终乘数,1.0,auditable output,0.94-1.06
+referee_adjustment_note,output,裁判计算摘要,,reporting only,
